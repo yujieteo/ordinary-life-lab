@@ -125,18 +125,10 @@ function installStyles(): void {
   cssInstalled = true;
   if (typeof document === "undefined") return;
   if ("adoptedStyleSheets" in document && typeof CSSStyleSheet !== "undefined") {
-    try {
-      const sheet = new CSSStyleSheet();
-      sheet.replaceSync(WORKBENCH_CSS);
-      document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet];
-      return;
-    } catch {
-      // Fall through to style element if adoptedStyleSheets is restricted
-    }
+    const sheet = new CSSStyleSheet();
+    sheet.replaceSync(WORKBENCH_CSS);
+    document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet];
   }
-  const style = document.createElement("style");
-  style.textContent = WORKBENCH_CSS;
-  document.head.appendChild(style);
 }
 
 interface PackWorkspace {
