@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://teoyujie.org/ordinary-life-lab/schema/scenario-pack.schema.json",
+  "title": "Ordinary Life Lab Scenario Pack",
+  "description": "Domain-agnostic declarative schema for evidence-grounded historical and empirical forensic scenarios.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "title",
+    "subtitle",
+    "domain",
+    "eraLabel",
+    "locationLabel",
+    "focalQuestion",
+    "currency",
+    "documents",
+    "initialLedger",
+    "claimPrompts",
+    "hegelArc",
+    "spatialModel",
+    "docentEntries",
+    "transferProbes",
+    "bibliography"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "title": { "type": "string", "minLength": 4 },
+    "subtitle": { "type": "string", "minLength": 4 },
+    "domain": {
+      "type": "string",
+      "enum": ["social-history", "urban-history", "epidemiology", "policy-forensics", "engineering-forensics", "custom"]
+    },
+    "eraLabel": { "type": "string", "minLength": 2 },
+    "locationLabel": { "type": "string", "minLength": 2 },
+    "focalQuestion": { "type": "string", "minLength": 12 },
+    "currency": {
+      "type": "object",
+      "required": ["code", "symbol", "unitLabel", "decimals"],
+      "properties": {
+        "code": { "type": "string", "minLength": 1 },
+        "symbol": { "type": "string" },
+        "unitLabel": { "type": "string" },
+        "decimals": { "type": "integer", "minimum": 0, "maximum": 4 }
+      }
+    },
+    "documents": {
+      "type": "array",
+      "minLength": 2,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "shelfmark", "archiveName", "sourceUrl", "recordedAt", "validFrom", "validTo", "sourceType", "authorPerspective", "structuralBiasNote", "physicalCondition", "text", "passages", "extractions"]
+      }
+    },
+    "initialLedger": { "type": "array", "minLength": 3 },
+    "claimPrompts": { "type": "array", "minLength": 2 },
+    "hegelArc": {
+      "type": "object",
+      "required": ["initialAssumption", "anomalyPassageId", "anomalySummary", "sublationOptions", "correctSublationId"]
+    },
+    "spatialModel": {
+      "type": "object",
+      "required": ["blockTitle", "mapAttribution", "eras", "parcels", "changeQueries", "defaultSeed", "horizonDays", "levers", "agentArchetypes", "conservationLaws"]
+    },
+    "docentEntries": { "type": "array", "minLength": 2 },
+    "transferProbes": { "type": "array", "minLength": 2 },
+    "bibliography": { "type": "array", "minLength": 2 }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-15",
+  "packs": [
+    {
+      "id": "sg-kreta-ayer-1901",
+      "title": "Singapore, 1901–1907: Kreta Ayer Shophouse & Rickshaw Coolie",
+      "subtitle": "Why municipal cubicle clearances failed to free working-class budgets in colonial Chinatown",
+      "domain": "social-history",
+      "eraLabel": "1901–1907",
+      "locationLabel": "Kreta Ayer, Singapore",
+      "file": "sg-kreta-ayer-1901.json",
+      "baselineSha256": "56494c6a9f2b74227b3b10716487ab853f0675dd4baae3d890ca781d6b0a99b7",
+      "calibrationAutoAcc": 1,
+      "routedFields": 2
+    },
+    {
+      "id": "nyc-orchard-1900",
+      "title": "New York City, 1900–1901: 97 Orchard Street Dumbbell Tenement",
+      "subtitle": "Why housing laws reshaped new blocks immediately while existing tenements passed costs through to boarders",
+      "domain": "urban-history",
+      "eraLabel": "1879–1901",
+      "locationLabel": "Lower East Side, New York",
+      "file": "nyc-orchard-1900.json",
+      "baselineSha256": "fd75ff6f29e7c5ae4df28ce633cc55d96720b40d8959bb69b62fae46d66909ef",
+      "calibrationAutoAcc": 1,
+      "routedFields": 2
+    },
+    {
+      "id": "soho-broad-st-1854",
+      "title": "Soho, London, Sept 1854: Broad Street Pump & Everyday Water Routines",
+      "subtitle": "Cross-domain scientific forensics: negative controls, onset timing, and dismantling two myths at once",
+      "domain": "epidemiology",
+      "eraLabel": "Aug–Sep 1854",
+      "locationLabel": "Soho, London",
+      "file": "soho-broad-st-1854.json",
+      "baselineSha256": "7b10f0da4a3d28e640136f6bd6d878b529fcb1c0188e66a00c35c37df406fbee",
+      "calibrationAutoAcc": 1,
+      "routedFields": 2
+    }
+  ]
+}

@@ -1,0 +1,848 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "nyc-orchard-1900",
+  "title": "New York City, 1900–1901: 97 Orchard Street Dumbbell Tenement",
+  "subtitle": "Why housing laws reshaped new blocks immediately while existing tenements passed costs through to boarders",
+  "domain": "urban-history",
+  "eraLabel": "1879–1901",
+  "locationLabel": "Lower East Side, New York",
+  "focalQuestion": "Why did two landmark tenement laws (1879 and 1901) leave pre-existing Orchard Street households crowded with boarders for decades?",
+  "currency": {
+    "code": "USD",
+    "symbol": "$",
+    "unitLabel": "USD",
+    "decimals": 2
+  },
+  "documents": [
+    {
+      "id": "nyc-doc-census-1900",
+      "title": "1900 U.S. Federal Census — 97 Orchard Street, 10th Ward",
+      "shelfmark": "NARA T623, Roll 1094, ED 236 (June 1900)",
+      "archiveName": "U.S. National Archives / Lower East Side Tenement Museum",
+      "sourceUrl": "https://www.archives.gov/",
+      "recordedAt": "1900-06-12",
+      "validFrom": "1900-01-01",
+      "validTo": "1900-12-31",
+      "sourceType": "census",
+      "authorPerspective": "Federal Census Enumerator conducting door-to-door household schedules",
+      "structuralBiasNote": "Accurate snapshot of June household composition, but misses seasonal garment layoffs and informal night-only lodgers hidden from landlords.",
+      "physicalCondition": {
+        "degradationSummary": "Microfilm scan of cursive ledger sheet with ink bleed across apartment square footage and floor rent figures.",
+        "restorationNote": "RealHDR sharpens faded pencil enumerator annotations without removing original ledger gridlines.",
+        "inkFading": 0.45,
+        "stainLevel": 0.25
+      },
+      "text": "TWELFTH CENSUS OF THE UNITED STATES (JUNE 1900) — MANHATTAN, 10TH WARD, 97 ORCHARD STREET. Constructed in 1863 on a standard 25-by-100-foot lot, this five-storey brick tenement divides each floor into four 325-square-foot railroad apartments of three rooms each. Census enumerators record multiple households of 7 to 9 persons—parents, children, and paying garment-worker boarders—sharing a single three-room flat with only the front parlour opening onto the street. Running water is absent above the backyard hydrant; tenants haul pails up four or five wooden flights, causing lower-floor flats to rent for $12.50/month while hotter top-floor flats rent for $9.50/month.",
+      "passages": [
+        {
+          "id": "nyc-p1-flat",
+          "label": "325 sq ft three-room flat with 7–9 residents",
+          "start": 201,
+          "end": 413,
+          "epistemicRole": "direct-observation"
+        },
+        {
+          "id": "nyc-p2-floor-ladder",
+          "label": "Inverse floor-ladder rent ($12.50 ground vs $9.50 top)",
+          "start": 519,
+          "end": 671,
+          "epistemicRole": "direct-observation"
+        }
+      ],
+      "extractions": [
+        {
+          "id": "nyc-ex-rent-top",
+          "fieldName": "Top-Floor 3-Room Monthly Rent (1900)",
+          "unit": "USD/month",
+          "bbox": [
+            15,
+            72,
+            74,
+            15
+          ],
+          "magnifiedSnippet": "…lower-floor flats to rent for $12.50/month while hotter top-floor flats rent for [ $9.50 ]/month…",
+          "votes": [
+            {
+              "model": "VLM-A (Qwen-VL)",
+              "value": "$9.50/mo",
+              "confidence": 0.65
+            },
+            {
+              "model": "VLM-B (Gemini-Vision)",
+              "value": "$9.50/mo",
+              "confidence": 0.69
+            },
+            {
+              "model": "VLM-C (InternVL)",
+              "value": "$4.50/mo",
+              "confidence": 0.61
+            },
+            {
+              "model": "VLM-D (Pixtral)",
+              "value": "$9.50/mo",
+              "confidence": 0.58
+            },
+            {
+              "model": "VLM-E (Llama-Vision)",
+              "value": "$4.50/mo",
+              "confidence": 0.54
+            }
+          ],
+          "groundTruthValue": "$9.50/mo",
+          "candidateOptions": [
+            "$4.50/mo",
+            "$9.50/mo",
+            "$15.50/mo"
+          ],
+          "ambiguityReason": "Open cursive loop on '9' causes 2 of 5 VLMs to misread '$9.50' as '$4.50'; routed to historian.",
+          "passageId": "nyc-p2-floor-ladder"
+        }
+      ]
+    },
+    {
+      "id": "nyc-doc-commission-1900",
+      "title": "NY State Tenement House Commission Report (1900)",
+      "shelfmark": "De Forest & Veiller (1903), Vol. 1, pp. 4–29",
+      "archiveName": "New York State Legislative Documents / Internet Archive",
+      "sourceUrl": "https://archive.org/",
+      "recordedAt": "1901-02-25",
+      "validFrom": "1879-05-01",
+      "validTo": "1901-04-11",
+      "sourceType": "commission-deposition",
+      "authorPerspective": "Progressive Housing Reformers (De Forest & Veiller) advocating statutory code overhaul",
+      "structuralBiasNote": "Documents architectural hazards with precision, though highlights worst-case blocks to build legislative momentum.",
+      "physicalCondition": {
+        "degradationSummary": "Printed legislative volume with crease across airshaft width numeral.",
+        "restorationNote": "RealHDR preserves halftone plate detail while lifting '28-inch' numeral contrast.",
+        "inkFading": 0.28,
+        "stainLevel": 0.22
+      },
+      "text": "REPORT OF THE NEW YORK STATE TENEMENT HOUSE COMMISSION OF 1900 (ROBERT W. DE FOREST & LAWRENCE VEILLER, 1901). The 1879 'Old Law' Act mandated a window in every room, inspiring architect James E. Ware's 'dumbbell' plan covering 85 to 90 percent of a 25×100 ft lot. In 1879 promoters hailed the dumbbell airshaft as a decisive ventilation triumph. Room-by-room inspection in 1900 refutes that claim: the narrow 28-inch interior airshafts admit almost no daylight below the top storey, trap foul refuse, and act as vertical chimneys spreading tenement fires. Tenants in the 10th Ward spend between 33 and 45 percent of household earnings on rent, forcing families to take in lodgers whenever piecework garment wages dip.",
+      "passages": [
+        {
+          "id": "nyc-p3-retracted-1879",
+          "label": "Retracted 1879 dumbbell ventilation claim",
+          "start": 265,
+          "end": 346,
+          "epistemicRole": "retracted-claim"
+        },
+        {
+          "id": "nyc-p4-airshaft",
+          "label": "28-inch dumbbell airshaft failure",
+          "start": 399,
+          "end": 556,
+          "epistemicRole": "direct-observation"
+        },
+        {
+          "id": "nyc-p5-rent-share",
+          "label": "33–45% rent share & lodger buffer",
+          "start": 557,
+          "end": 718,
+          "epistemicRole": "official-aggregate"
+        }
+      ],
+      "extractions": [
+        {
+          "id": "nyc-ex-shaft",
+          "fieldName": "Dumbbell Interior Airshaft Width",
+          "unit": "inches",
+          "bbox": [
+            14,
+            46,
+            70,
+            15
+          ],
+          "magnifiedSnippet": "…the narrow [ 28-inch ] interior airshafts admit almost no daylight below the top storey…",
+          "votes": [
+            {
+              "model": "VLM-A (Qwen-VL)",
+              "value": "28 inches",
+              "confidence": 0.63
+            },
+            {
+              "model": "VLM-B (Gemini-Vision)",
+              "value": "28 inches",
+              "confidence": 0.67
+            },
+            {
+              "model": "VLM-C (InternVL)",
+              "value": "88 inches",
+              "confidence": 0.6
+            },
+            {
+              "model": "VLM-D (Pixtral)",
+              "value": "28 inches",
+              "confidence": 0.59
+            },
+            {
+              "model": "VLM-E (Llama-Vision)",
+              "value": "23 inches",
+              "confidence": 0.56
+            }
+          ],
+          "groundTruthValue": "28 inches",
+          "candidateOptions": [
+            "23 inches",
+            "28 inches",
+            "88 inches"
+          ],
+          "ambiguityReason": "Smudged ink speck inside '2' and '8' drops consensus below τ=0.78.",
+          "passageId": "nyc-p4-airshaft"
+        },
+        {
+          "id": "nyc-ex-lot",
+          "fieldName": "Standard Manhattan Tenement Lot",
+          "unit": "feet",
+          "bbox": [
+            12,
+            18,
+            72,
+            14
+          ],
+          "magnifiedSnippet": "…covering 85 to 90 percent of a 25×100 ft lot…",
+          "votes": [
+            {
+              "model": "VLM-A (Qwen-VL)",
+              "value": "25×100 ft",
+              "confidence": 0.96
+            },
+            {
+              "model": "VLM-B (Gemini-Vision)",
+              "value": "25×100 ft",
+              "confidence": 0.97
+            },
+            {
+              "model": "VLM-C (InternVL)",
+              "value": "25×100 ft",
+              "confidence": 0.95
+            },
+            {
+              "model": "VLM-D (Pixtral)",
+              "value": "25×100 ft",
+              "confidence": 0.94
+            },
+            {
+              "model": "VLM-E (Llama-Vision)",
+              "value": "25×100 ft",
+              "confidence": 0.93
+            }
+          ],
+          "groundTruthValue": "25×100 ft",
+          "candidateOptions": [
+            "20×80 ft",
+            "25×100 ft",
+            "50×100 ft"
+          ],
+          "ambiguityReason": "Unanimous 5/5 ensemble agreement; auto-accepted.",
+          "passageId": "nyc-p4-airshaft"
+        }
+      ]
+    },
+    {
+      "id": "nyc-doc-act-1901",
+      "title": "Tenement House Act of 1901 ('New Law') & Cost-of-Living Return",
+      "shelfmark": "Laws of NY 1901, Ch. 334 (Apr 12, 1901) & US BoL 18th Report",
+      "archiveName": "New York State Archives / U.S. Bureau of Labor",
+      "sourceUrl": "https://www.loc.gov/",
+      "recordedAt": "1901-04-12",
+      "validFrom": "1901-04-12",
+      "validTo": "1929-12-31",
+      "sourceType": "statistical-table",
+      "authorPerspective": "New York State Legislature & Federal Labour Statisticians",
+      "structuralBiasNote": "Statutes describe legal compliance mandates, not the lag of municipal inspection or informal landlord rent pass-through.",
+      "physicalCondition": {
+        "degradationSummary": "Clean statutory session-law print.",
+        "restorationNote": "Minimal restoration needed.",
+        "inkFading": 0.14,
+        "stainLevel": 0.1
+      },
+      "text": "TENEMENT HOUSE ACT OF 1901 ('NEW LAW', ENACTED APRIL 12, 1901) & U.S. COMMISSIONER OF LABOR BUDGET SURVEY (1901). Passed on April 12, 1901, the New Law outlawed construction of new dumbbell tenements by mandating wide interior courtyards and private indoor water closets in new buildings. Crucially, the Act was not retroactive for existing building footprints: pre-1901 Old Law tenements such as 97 Orchard Street were permitted to remain standing, required only to cut interior transom windows and install one water closet per two families. Garment finishers and pushcart households earning $7.50 to $9.50 per week faced $1.50 to $2.00 monthly rent increases as landlords passed renovation outlays onto tenants, driving boarder intake higher.",
+      "passages": [
+        {
+          "id": "nyc-p6-nonretro",
+          "label": "Non-retroactivity of 1901 Act on existing footprints",
+          "start": 289,
+          "end": 542,
+          "epistemicRole": "anomaly-evidence"
+        },
+        {
+          "id": "nyc-p7-passthrough",
+          "label": "Rent pass-through & boarder rise after renovation",
+          "start": 543,
+          "end": 744,
+          "epistemicRole": "anomaly-evidence"
+        }
+      ],
+      "extractions": [
+        {
+          "id": "nyc-ex-wage",
+          "fieldName": "Weekly Garment Household Earnings",
+          "unit": "USD/week",
+          "bbox": [
+            14,
+            64,
+            72,
+            14
+          ],
+          "magnifiedSnippet": "…garment finishers and pushcart households earning $7.50 to $9.50 per week…",
+          "votes": [
+            {
+              "model": "VLM-A (Qwen-VL)",
+              "value": "$7.50–$9.50/wk",
+              "confidence": 0.94
+            },
+            {
+              "model": "VLM-B (Gemini-Vision)",
+              "value": "$7.50–$9.50/wk",
+              "confidence": 0.95
+            },
+            {
+              "model": "VLM-C (InternVL)",
+              "value": "$7.50–$9.50/wk",
+              "confidence": 0.92
+            },
+            {
+              "model": "VLM-D (Pixtral)",
+              "value": "$7.50–$9.50/wk",
+              "confidence": 0.93
+            },
+            {
+              "model": "VLM-E (Llama-Vision)",
+              "value": "$7.50–$9.50/wk",
+              "confidence": 0.91
+            }
+          ],
+          "groundTruthValue": "$7.50–$9.50/wk",
+          "candidateOptions": [
+            "$3.00–$4.50/wk",
+            "$7.50–$9.50/wk",
+            "$18.00–$22.00/wk"
+          ],
+          "ambiguityReason": "Unanimous 5/5 ensemble agreement; auto-accepted.",
+          "passageId": "nyc-p7-passthrough"
+        }
+      ]
+    }
+  ],
+  "initialLedger": [
+    {
+      "id": "nyc-f1-flat",
+      "subject": "97 Orchard Street 3-room flat",
+      "predicate": "houses_residents_in_325_sqft",
+      "object": "7 to 9 family members and boarders",
+      "validFrom": "1900-01-01",
+      "validTo": "1905-12-31",
+      "recordedAt": "1900-06-12",
+      "passageId": "nyc-p1-flat",
+      "documentId": "nyc-doc-census-1900",
+      "confidence": 0.96,
+      "eraTag": "1900-baseline"
+    },
+    {
+      "id": "nyc-f2-ladder",
+      "subject": "Pre-1901 tenement rent ladder",
+      "predicate": "prices_lower_floors_higher",
+      "object": "$12.50/mo lower vs $9.50/mo top floor due to water hauling",
+      "validFrom": "1895-01-01",
+      "validTo": "1901-04-11",
+      "recordedAt": "1900-06-12",
+      "passageId": "nyc-p2-floor-ladder",
+      "documentId": "nyc-doc-census-1900",
+      "confidence": 0.94,
+      "eraTag": "1900-baseline"
+    },
+    {
+      "id": "nyc-f3-retracted-1879",
+      "subject": "1879 Dumbbell Airshaft Design",
+      "predicate": "provides_adequate_room_ventilation",
+      "object": "hailed as a decisive ventilation triumph on 25×100 ft lots",
+      "validFrom": "1879-05-01",
+      "validTo": "1900-12-31",
+      "recordedAt": "1879-06-01",
+      "retractedAt": "1901-02-25",
+      "retractedBy": "NY State Tenement House Commission (De Forest & Veiller)",
+      "retractionReason": "28-inch shafts failed to bring daylight to lower floors, trapped refuse, and acted as fire flues.",
+      "passageId": "nyc-p3-retracted-1879",
+      "documentId": "nyc-doc-commission-1900",
+      "confidence": 0.15,
+      "eraTag": "1879-retracted"
+    },
+    {
+      "id": "nyc-f4-newlaw",
+      "subject": "Tenement House Act of 1901",
+      "predicate": "applies_non_retroactively_to_footprints",
+      "object": "bars new dumbbells; existing buildings retrofit windows & shared WCs",
+      "validFrom": "1901-04-12",
+      "validTo": "1929-12-31",
+      "recordedAt": "1901-04-12",
+      "passageId": "nyc-p6-nonretro",
+      "documentId": "nyc-doc-act-1901",
+      "confidence": 0.98,
+      "eraTag": "1901-new-law"
+    },
+    {
+      "id": "nyc-f5-passthrough",
+      "subject": "Post-1901 retrofit outlay",
+      "predicate": "increases_tenant_rent_and_boarding",
+      "object": "+$1.50 to $2.00/mo rent pass-through on $7.50–$9.50/wk earnings",
+      "validFrom": "1901-04-12",
+      "validTo": "1906-12-31",
+      "recordedAt": "1901-09-01",
+      "passageId": "nyc-p7-passthrough",
+      "documentId": "nyc-doc-act-1901",
+      "confidence": 0.93,
+      "eraTag": "1901-new-law"
+    }
+  ],
+  "claimPrompts": [
+    {
+      "id": "nyc-c1",
+      "statement": "In June 1900, upper-floor flats at 97 Orchard Street cost less than ground-floor flats because households had to haul backyard water up four or five flights.",
+      "targetYear": 1900,
+      "supportingPassageIds": [
+        "nyc-p2-floor-ladder"
+      ],
+      "contradictingPassageIds": [],
+      "hasTemporalViolation": false,
+      "explanation": "Directly corroborated by the June 1900 schedule ($12.50 lower vs $9.50 top) before indoor plumbing retrofits."
+    },
+    {
+      "id": "nyc-c2",
+      "statement": "During the June 1900 Census, 97 Orchard Street already featured mandatory indoor water closets installed under the Tenement House Act of 1901.",
+      "targetYear": 1900,
+      "supportingPassageIds": [],
+      "contradictingPassageIds": [
+        "nyc-p6-nonretro",
+        "nyc-p2-floor-ladder"
+      ],
+      "hasTemporalViolation": true,
+      "temporalViolationKind": "anachronism",
+      "explanation": "Allen-interval anachronism: the New Law was enacted on April 12, 1901—ten months AFTER the June 1900 Census."
+    },
+    {
+      "id": "nyc-c3",
+      "statement": "The 1879 dumbbell airshaft eliminated tenement darkness and fire risk across the Lower East Side.",
+      "targetYear": 1900,
+      "supportingPassageIds": [],
+      "contradictingPassageIds": [
+        "nyc-p3-retracted-1879",
+        "nyc-p4-airshaft"
+      ],
+      "hasTemporalViolation": true,
+      "temporalViolationKind": "retracted-source",
+      "explanation": "Relies on the 1879 promotional claim formally refuted by the 1900 Tenement House Commission's physical measurements."
+    }
+  ],
+  "hegelArc": {
+    "initialAssumption": {
+      "id": "nyc-h0",
+      "title": "Immediate Statutory Cure Thesis",
+      "statement": "Passing stricter building ventilation and plumbing laws immediately eliminates dark rooms and overcrowding across working-class neighbourhoods.",
+      "originalDomain": "All Lower East Side tenement buildings (1879–1905)",
+      "explainedFactIds": [
+        "nyc-f1-flat",
+        "nyc-f2-ladder"
+      ]
+    },
+    "anomalyPassageId": "nyc-p7-passthrough",
+    "anomalySummary": "Existing Old Law tenements kept their 25×100 ft footprints under non-retroactivity, and mandatory retrofit costs raised rents by $1.50–$2.00/month—causing cash-strapped garment families to pack in more boarders.",
+    "sublationOptions": [
+      {
+        "id": "nyc-sub-narrow",
+        "label": "Split new-construction codes from existing-stock rent pass-through",
+        "narrowedOldDomain": "Newly constructed post-1901 apartment lots (where wide-courtyard geometry is locked in before leasing)",
+        "liftedInvariant": "Lot-geometry lock-in + compliance rent pass-through against wage ceilings",
+        "newStatement": "Housing codes transform new construction immediately, whereas existing stock responds via partial retrofits, rent pass-through, and compensatory household boarding until real wages rise or stock turns over.",
+        "newlyExplainedFactIds": [
+          "nyc-f4-newlaw",
+          "nyc-f5-passthrough"
+        ],
+        "preservesOldDomain": true,
+        "critique": "Valid Hegelian sublation: preserves the real triumph of the 1901 Act on new construction while explaining persistent crowding in existing Old Law stock."
+      },
+      {
+        "id": "nyc-sub-discard",
+        "label": "Claim building codes had no positive effect anywhere",
+        "narrowedOldDomain": "None",
+        "liftedInvariant": "Codes never improve safety",
+        "newStatement": "Neither the 1879 nor the 1901 Act improved housing quality for any New Yorker.",
+        "newlyExplainedFactIds": [
+          "nyc-f5-passthrough"
+        ],
+        "preservesOldDomain": false,
+        "critique": "Non-monotonic: ignores the documented courtyard, fireproofing, and private toilet transformation in all post-1901 construction."
+      }
+    ],
+    "correctSublationId": "nyc-sub-narrow"
+  },
+  "spatialModel": {
+    "blockTitle": "Orchard Street 25×100 ft Parcel Block (10th Ward, Manhattan)",
+    "mapAttribution": "Sanborn Fire Insurance Map (Manhattan Vol. 1, 1894/1903) & 1900 Tenement House Commission diagrams",
+    "eras": [
+      {
+        "id": "era-1900",
+        "label": "1900 Old-Law Baseline",
+        "year": 1900,
+        "summary": "25×100 ft lots covered 85–90% by dumbbell/railroad tenements sharing backyard privies."
+      },
+      {
+        "id": "era-1902",
+        "label": "1902 Post-Act Retrofit",
+        "year": 1902,
+        "summary": "Existing lots cut transom windows and add shared hall WCs with higher rents; new lots shift to wide courtyards."
+      }
+    ],
+    "parcels": [
+      {
+        "id": "nyc-lot-97",
+        "label": "97 Orchard St (Pre-1879 Railroad Tenement)",
+        "kind": "residential",
+        "x": 50,
+        "y": 60,
+        "w": 260,
+        "h": 220,
+        "geometryStatus": "documented-intact",
+        "sourceCitation": "1900 US Census ED 236 & Sanborn Vol. 1",
+        "eraStates": [
+          {
+            "eraId": "era-1900",
+            "occupants": 112,
+            "metricValue": 11,
+            "metricLabel": "$/mo avg rent",
+            "conditionTag": "stressed",
+            "summary": "20 three-room flats (325 sq ft); backyard hydrant & privies."
+          },
+          {
+            "eraId": "era-1902",
+            "occupants": 120,
+            "metricValue": 12.75,
+            "metricLabel": "$/mo avg rent",
+            "conditionTag": "reformed",
+            "summary": "Interior windows & hall WCs added; rent pass-through lifts boarding."
+          }
+        ]
+      },
+      {
+        "id": "nyc-lot-dumbbell",
+        "label": "99 Orchard St (1879 Dumbbell + 28\" Shaft)",
+        "kind": "residential",
+        "x": 340,
+        "y": 60,
+        "w": 260,
+        "h": 220,
+        "geometryStatus": "documented-intact",
+        "sourceCitation": "1900 Tenement House Commission Plate II",
+        "eraStates": [
+          {
+            "eraId": "era-1900",
+            "occupants": 128,
+            "metricValue": 11.5,
+            "metricLabel": "$/mo avg rent",
+            "conditionTag": "acute-risk",
+            "summary": "28-inch airshaft choked with refuse; severe fire flue hazard."
+          },
+          {
+            "eraId": "era-1902",
+            "occupants": 130,
+            "metricValue": 13,
+            "metricLabel": "$/mo avg rent",
+            "conditionTag": "stressed",
+            "summary": "Footprint grandfathered; shaft cleaned & hallway lighting mandated."
+          }
+        ]
+      },
+      {
+        "id": "nyc-lot-yard",
+        "label": "Shared Rear Yard (Hydrant & Privy Vaults)",
+        "kind": "water-source",
+        "x": 50,
+        "y": 310,
+        "w": 550,
+        "h": 100,
+        "geometryStatus": "documented-intact",
+        "sourceCitation": "Sanborn Lot Rear-Yard Survey",
+        "eraStates": [
+          {
+            "eraId": "era-1900",
+            "occupants": 240,
+            "metricValue": 5,
+            "metricLabel": "flights to haul water",
+            "conditionTag": "acute-risk",
+            "summary": "Entire block hauls water from yard hydrant; drives inverse floor-ladder rent."
+          },
+          {
+            "eraId": "era-1902",
+            "occupants": 250,
+            "metricValue": 1,
+            "metricLabel": "WC per 2 families",
+            "conditionTag": "reformed",
+            "summary": "School-sink privies replaced by indoor hall plumbing."
+          }
+        ]
+      },
+      {
+        "id": "nyc-lot-newlaw",
+        "label": "Adjacent 50×100 ft New-Law Courtyard Plot",
+        "kind": "residential",
+        "x": 640,
+        "y": 60,
+        "w": 300,
+        "h": 350,
+        "geometryStatus": "reconstructed-inferred",
+        "sourceCitation": "Inferred post-1901 double-lot New Law compliance model",
+        "eraStates": [
+          {
+            "eraId": "era-1900",
+            "occupants": 0,
+            "metricValue": 0,
+            "metricLabel": "pre-act vacant/old",
+            "conditionTag": "baseline",
+            "summary": "Before Apr 1901, single 25-ft lots favoured narrow dumbbells."
+          },
+          {
+            "eraId": "era-1902",
+            "occupants": 110,
+            "metricValue": 16.5,
+            "metricLabel": "$/mo New-Law rent",
+            "conditionTag": "reformed",
+            "summary": "Wide light court & private baths—safer, but priced above $7.50/wk finishers."
+          }
+        ]
+      }
+    ],
+    "changeQueries": [
+      {
+        "id": "nyc-q1-rent",
+        "query": "Where did retrofit compliance increase rents and boarding without changing building footprints?",
+        "targetParcelIds": [
+          "nyc-lot-97",
+          "nyc-lot-dumbbell"
+        ],
+        "epochFrom": "era-1900",
+        "epochTo": "era-1902",
+        "explanation": "Both 97 and 99 Orchard Street kept their grandfathered 25×100 ft shells while monthly rents rose $1.50–$1.75, keeping occupancy high as tenants took boarders."
+      }
+    ],
+    "defaultSeed": 19000612,
+    "horizonDays": 30,
+    "levers": [
+      {
+        "id": "weekly_wage_usd",
+        "label": "Weekly Garment Household Wage",
+        "unit": "$/wk",
+        "min": 5,
+        "max": 14,
+        "step": 0.5,
+        "defaultValue": 8.5,
+        "historicalReferenceNote": "1900–1901 garment finisher household average: $7.50–$9.50/wk."
+      },
+      {
+        "id": "monthly_rent_usd",
+        "label": "Monthly 3-Room Flat Rent",
+        "unit": "$/mo",
+        "min": 8,
+        "max": 18,
+        "step": 0.5,
+        "defaultValue": 11,
+        "historicalReferenceNote": "1900 mean $11.00/mo ($9.50 top to $12.50 lower); +$1.75 after 1901 retrofits."
+      },
+      {
+        "id": "boarder_income_usd",
+        "label": "Monthly Boarder Contribution",
+        "unit": "$/mo",
+        "min": 0,
+        "max": 8,
+        "step": 1,
+        "defaultValue": 3,
+        "historicalReferenceNote": "Typical lodger paid $3/month for a parlour sofa or shared room."
+      }
+    ],
+    "agentArchetypes": [
+      {
+        "id": "nyc-arch-lower",
+        "name": "Lower-Floor Garment Families (97 Orchard)",
+        "parcelId": "nyc-lot-97",
+        "count": 10,
+        "baseIncomePerDay": 1.31,
+        "baseFixedCostPerDay": 0.08,
+        "baseShelterCostPerDay": 0.41,
+        "baseSubsistenceCostPerDay": 0.72,
+        "baseRiskExposure": 0.01,
+        "calorieFloor": 2100,
+        "baseCaloriesPerDay": 2350,
+        "walkRadiusMinutes": 8,
+        "leverEffects": [
+          {
+            "leverId": "weekly_wage_usd",
+            "target": "income",
+            "coefficient": 0.1428
+          },
+          {
+            "leverId": "boarder_income_usd",
+            "target": "income",
+            "coefficient": 0.0333
+          },
+          {
+            "leverId": "monthly_rent_usd",
+            "target": "shelterCost",
+            "coefficient": 0.0333
+          }
+        ]
+      },
+      {
+        "id": "nyc-arch-top",
+        "name": "Top-Floor Pushcart & Finisher Families (99 Orchard)",
+        "parcelId": "nyc-lot-dumbbell",
+        "count": 12,
+        "baseIncomePerDay": 1.16,
+        "baseFixedCostPerDay": 0.07,
+        "baseShelterCostPerDay": 0.34,
+        "baseSubsistenceCostPerDay": 0.7,
+        "baseRiskExposure": 0.016,
+        "calorieFloor": 2100,
+        "baseCaloriesPerDay": 2220,
+        "walkRadiusMinutes": 10,
+        "leverEffects": [
+          {
+            "leverId": "weekly_wage_usd",
+            "target": "income",
+            "coefficient": 0.1428
+          },
+          {
+            "leverId": "boarder_income_usd",
+            "target": "income",
+            "coefficient": 0.0333
+          },
+          {
+            "leverId": "monthly_rent_usd",
+            "target": "shelterCost",
+            "coefficient": 0.0333
+          }
+        ]
+      }
+    ],
+    "conservationLaws": [
+      {
+        "id": "nyc-law-rent",
+        "name": "Tenement Rent-Burden Ceiling",
+        "formulaDescription": "Shelter share of daily earnings remains ≤ 35% without forcing extreme overcrowding.",
+        "thresholdLabel": "≤ 35% of income",
+        "criticalValue": 35,
+        "comparator": "<=",
+        "unit": "%"
+      },
+      {
+        "id": "nyc-law-calorie",
+        "name": "Household Caloric Adequacy",
+        "formulaDescription": "Adult-equivalent daily food energy remains ≥ 2,100 kcal/day after rent and coal.",
+        "thresholdLabel": "≥ 2,100 kcal/day",
+        "criticalValue": 2100,
+        "comparator": ">=",
+        "unit": "kcal/day"
+      }
+    ]
+  },
+  "docentEntries": [
+    {
+      "id": "nyc-docent-1",
+      "queryType": "define",
+      "label": "Why were lower floors more expensive than top floors in 1900?",
+      "noviceAnswer": "There were no elevators and often no upper-floor running water—tenants on the 5th floor had to haul heavy buckets of water and coal up five flights of stairs.",
+      "practitionerAnswer": "The 'inverse floor ladder' ($12.50 lower vs $9.50 top) priced the physical labour of vertical water/coal transport and summer heat before indoor plumbing and elevators reversed urban rent gradients.",
+      "specialistAnswer": "Comparing 1900 rent gradients against modern Manhattan penthouses illustrates how infrastructure shifts invert spatial price curves—an exact check against anachronistic intuitions.",
+      "citedPassageIds": [
+        "nyc-p2-floor-ladder"
+      ]
+    },
+    {
+      "id": "nyc-docent-2",
+      "queryType": "bias",
+      "label": "How do Census schedules and Commission reports complement each other?",
+      "noviceAnswer": "The Census shows who lived in each flat on one June week; the Commission explains the building design and laws.",
+      "practitionerAnswer": "Census schedules ground actual household counts and boarders, whereas De Forest & Veiller capture physical lot geometry and institutional code mechanics.",
+      "specialistAnswer": "Triangulating NARA T623 microdata with De Forest & Veiller (1903) and US BoL budgets bridges demographic counts, architecture, and real household solvency.",
+      "citedPassageIds": [
+        "nyc-p1-flat",
+        "nyc-p5-rent-share"
+      ]
+    }
+  ],
+  "transferProbes": [
+    {
+      "id": "nyc-tr-1",
+      "skill": "contextualization",
+      "unseenExcerptTitle": "1902 Landlord Petition to the NY Tenement House Department",
+      "unseenExcerptSource": "Municipal Archives, THD Correspondence (1902)",
+      "unseenExcerptDate": "1902-05-18",
+      "unseenExcerptText": "Having expended $1,100 cutting interior partitions and removing the yard school-sink at 104 Ludlow Street, I have adjusted 3-room rents from $10.50 to $12.50; yet inspectors complain that tenants have admitted two extra lodgers.",
+      "question": "Which structural mechanism from our Hegel synthesis explains this 1902 landlord letter?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Compliance cost pass-through on fixed wages forced tenants to monetize floor space via boarders to keep their daily calorie-and-rent budget solvent.",
+          "isCorrect": true,
+          "feedback": "Spot on! The exact same conservation law links retrofit cost pass-through to increased boarding."
+        },
+        {
+          "id": "b",
+          "text": "The 1901 Act required landlords to house at least two boarders per flat.",
+          "isCorrect": false,
+          "feedback": "The Act restricted overcrowding rather than mandating boarders; boarding was a household budget response."
+        },
+        {
+          "id": "c",
+          "text": "Tenants preferred smaller rooms after plumbing was installed.",
+          "isCorrect": false,
+          "feedback": "Boarding rose because a $2/month rent hike consumed ~5% of monthly earnings on an already stretched $8.50/week budget."
+        }
+      ]
+    },
+    {
+      "id": "nyc-tr-2",
+      "skill": "corroboration",
+      "unseenExcerptTitle": "1880 Architectural Trade Magazine Editorial",
+      "unseenExcerptSource": "The Plumber and Sanitary Engineer (1880)",
+      "unseenExcerptDate": "1880-03-01",
+      "unseenExcerptText": "The prize-winning dumbbell plan guarantees every sleeping alcove an external window, conclusively solving the dark-room problem on Manhattan's 25-foot lots.",
+      "question": "Why should a historian corroborate this 1880 editorial against later physical inspection records?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Architectural blueprints show formal legal compliance ('a window exists'), not physical airflow or daylight at the bottom of a 28-inch shaft twenty years later.",
+          "isCorrect": true,
+          "feedback": "Exactly right—distinguishing paper statutory compliance from lived physical reality is a core historian's heuristic."
+        },
+        {
+          "id": "b",
+          "text": "Trade magazines never existed in 1880.",
+          "isCorrect": false,
+          "feedback": "The Plumber and Sanitary Engineer actually sponsored the 1879 competition that selected James Ware's dumbbell plan!"
+        },
+        {
+          "id": "c",
+          "text": "Manhattan lots were 100×100 feet in 1880.",
+          "isCorrect": false,
+          "feedback": "Manhattan's 1811 Commissioners' Grid established standard 25×100 ft lots."
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "id": "nyc-bib-1",
+      "citation": "De Forest, R. W., & Veiller, L. (Eds.). (1903). The Tenement House Problem (2 vols.). New York: Macmillan.",
+      "archiveOrPublisher": "NY State Tenement House Commission / Macmillan",
+      "year": 1903,
+      "url": "https://archive.org/",
+      "provenanceNote": "Official publication of the 1900 Commission's block inspections, rent tables, and legislative history."
+    },
+    {
+      "id": "nyc-bib-2",
+      "citation": "U.S. Bureau of the Census (1900). Twelfth Census of the United States, Schedule No. 1: Population — 97 Orchard Street, Manhattan.",
+      "archiveOrPublisher": "National Archives and Records Administration (NARA T623)",
+      "year": 1900,
+      "url": "https://www.archives.gov/",
+      "provenanceNote": "Raw household-level microdata for 97 Orchard Street residents and boarders."
+    }
+  ]
+}

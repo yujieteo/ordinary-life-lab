@@ -1,0 +1,842 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "soho-broad-st-1854",
+  "title": "Soho, London, Sept 1854: Broad Street Pump & Everyday Water Routines",
+  "subtitle": "Cross-domain scientific forensics: negative controls, onset timing, and dismantling two myths at once",
+  "domain": "epidemiology",
+  "eraLabel": "Aug–Sep 1854",
+  "locationLabel": "Soho, London",
+  "focalQuestion": "How did ordinary daily habits—beer rations, workhouse wells, factory tubs, and carted water—refute miasma AND complicate the legend of the pump handle?",
+  "currency": {
+    "code": "GBP",
+    "symbol": "d",
+    "unitLabel": "pence",
+    "decimals": 1
+  },
+  "documents": [
+    {
+      "id": "soho-doc-snow-1855",
+      "title": "John Snow — On the Mode of Communication of Cholera (2nd ed., 1855)",
+      "shelfmark": "Churchill 1855, pp. 38–54 & Table I",
+      "archiveName": "Wellcome Collection / UCLA Fielding School Archive",
+      "sourceUrl": "https://www.ph.ucla.edu/epi/snow/snowbook.html",
+      "recordedAt": "1855-01-15",
+      "validFrom": "1854-08-19",
+      "validTo": "1854-09-30",
+      "sourceType": "statistical-table",
+      "authorPerspective": "Physician & Anaesthesiologist testing waterborne transmission hypothesis against orthodox miasma",
+      "structuralBiasNote": "Extraordinarily rigorous negative controls and onset tables; Snow himself transparently warned that the epidemic had already declined before Sept 8 handle removal.",
+      "physicalCondition": {
+        "degradationSummary": "1855 octavo press print with ink blot partially obscuring Table I Sept 1 peak and brewery headcount.",
+        "restorationNote": "RealHDR isolates faded lead-type numerals while preserving paper foxing metadata.",
+        "inkFading": 0.36,
+        "stainLevel": 0.3
+      },
+      "text": "DR. JOHN SNOW — ON THE MODE OF COMMUNICATION OF CHOLERA (2ND ED., LONDON: JOHN CHURCHILL, JAN 1855). Within 250 yards of the spot where Cambridge Street joins Broad Street, upward of 500 fatal attacks occurred in ten days. Table I records daily fatal attacks beginning Aug 31 (56), peaking sharply on Sept 1 (143) and Sept 2 (116), falling to 54 on Sept 3, 46 on Sept 4, and already down to 12 on Sept 8—the very day the Vestry removed the pump handle. At the Poland Street Workhouse—three-fourths surrounded by fatal houses—only 5 deaths occurred among 535 inmates because the house drew from its own private well and the Grand Junction mains. At the Lion Brewery on Broad Street itself, none of the 70 workmen died; proprietor Mr. Huggins confirmed the men drank daily malt liquor and had a deep well on premises. Conversely, at Eley's Percussion Cap Factory (37 Broad Street), 18 of roughly 200 workers died after drinking from two tubs kept filled with Broad Street pump water; and widow Susannah Eley in distant Hampstead died on Sept 2 after having Broad Street water carted daily to her home.",
+      "passages": [
+        {
+          "id": "soho-p1-table1",
+          "label": "Table I onset curve peaking Sept 1 (143) before Sept 8 handle removal",
+          "start": 223,
+          "end": 452,
+          "epistemicRole": "anomaly-evidence"
+        },
+        {
+          "id": "soho-p2-controls",
+          "label": "Negative controls: Workhouse (5/535) & Lion Brewery (0/70)",
+          "start": 453,
+          "end": 815,
+          "epistemicRole": "direct-observation"
+        },
+        {
+          "id": "soho-p3-eley",
+          "label": "Positive natural experiment: 37 Broad St Factory & Hampstead widow",
+          "start": 828,
+          "end": 1099,
+          "epistemicRole": "direct-observation"
+        }
+      ],
+      "extractions": [
+        {
+          "id": "soho-ex-peak",
+          "fieldName": "Sept 1 Daily Fatal Attacks (Table I)",
+          "unit": "fatal attacks/day",
+          "bbox": [
+            14,
+            24,
+            74,
+            15
+          ],
+          "magnifiedSnippet": "…peaking sharply on Sept 1 ( [ 143 ] ) and Sept 2 (116), falling to 54 on Sept 3…",
+          "votes": [
+            {
+              "model": "VLM-A (Qwen-VL)",
+              "value": "143",
+              "confidence": 0.65
+            },
+            {
+              "model": "VLM-B (Gemini-Vision)",
+              "value": "143",
+              "confidence": 0.68
+            },
+            {
+              "model": "VLM-C (InternVL)",
+              "value": "113",
+              "confidence": 0.62
+            },
+            {
+              "model": "VLM-D (Pixtral)",
+              "value": "143",
+              "confidence": 0.59
+            },
+            {
+              "model": "VLM-E (Llama-Vision)",
+              "value": "148",
+              "confidence": 0.57
+            }
+          ],
+          "groundTruthValue": "143",
+          "candidateOptions": [
+            "113",
+            "143",
+            "148"
+          ],
+          "ambiguityReason": "Broken serif on '4' and ink dot on '3' split the 5-VLM ensemble across 143 / 113 / 148.",
+          "passageId": "soho-p1-table1"
+        },
+        {
+          "id": "soho-ex-brewery",
+          "fieldName": "Lion Brewery Cholera Deaths (out of ~70 men)",
+          "unit": "deaths",
+          "bbox": [
+            14,
+            56,
+            70,
+            14
+          ],
+          "magnifiedSnippet": "…At the Lion Brewery on Broad Street itself, none of the 70 workmen died…",
+          "votes": [
+            {
+              "model": "VLM-A (Qwen-VL)",
+              "value": "0 deaths",
+              "confidence": 0.96
+            },
+            {
+              "model": "VLM-B (Gemini-Vision)",
+              "value": "0 deaths",
+              "confidence": 0.97
+            },
+            {
+              "model": "VLM-C (InternVL)",
+              "value": "0 deaths",
+              "confidence": 0.95
+            },
+            {
+              "model": "VLM-D (Pixtral)",
+              "value": "0 deaths",
+              "confidence": 0.94
+            },
+            {
+              "model": "VLM-E (Llama-Vision)",
+              "value": "0 deaths",
+              "confidence": 0.93
+            }
+          ],
+          "groundTruthValue": "0 deaths",
+          "candidateOptions": [
+            "0 deaths",
+            "18 deaths",
+            "70 deaths"
+          ],
+          "ambiguityReason": "Unanimous 5/5 ensemble agreement; auto-accepted.",
+          "passageId": "soho-p2-controls"
+        }
+      ]
+    },
+    {
+      "id": "soho-doc-vestry-1855",
+      "title": "St. James's Parish Vestry Inquiry Report (Rev. Henry Whitehead, 1855)",
+      "shelfmark": "St. James Westminster Vestry Report (1855), pp. 121–138",
+      "archiveName": "Westminster City Archives / London School of Hygiene",
+      "sourceUrl": "https://www.ph.ucla.edu/epi/snow/whitehead.html",
+      "recordedAt": "1855-07-25",
+      "validFrom": "1854-08-28",
+      "validTo": "1855-04-30",
+      "sourceType": "parish-inquiry",
+      "authorPerspective": "Local Curate who initially tried to refute Snow and ended up discovering the physical index case",
+      "structuralBiasNote": "Adversarial replication by an initial sceptic—high epistemic weight because Whitehead actively sought counterexamples to Snow's theory.",
+      "physicalCondition": {
+        "degradationSummary": "Printed parish pamphlet with damp smudge across cesspool separation distance.",
+        "restorationNote": "RealHDR lifts '2 feet 8 inches' clearly while marking edge water-staining.",
+        "inkFading": 0.34,
+        "stainLevel": 0.29
+      },
+      "text": "ST. JAMES'S PARISH CHOLERA INQUIRY COMMITTEE REPORT (REV. HENRY WHITEHEAD, 1855). Initial scepticism toward Dr. Snow gave way when house-by-house inquiry traced the index case to 40 Broad Street, immediately fronting the public pump. Five-month-old Baby Frances Lewis developed severe choleraic diarrhoea on August 28 and died on September 2, 1854. Her mother Sarah Lewis soaked soiled napkins in pails and emptied the wash-water into a decayed brick cesspool standing just 2 feet 8 inches from the lining of the Broad Street pump well. Excavation in April 1855 proved fluid percolated directly through perished mortar from the 40 Broad Street cesspool into the well; once Baby Frances died on Sept 2 and panicked residents fled Soho, fresh contamination ceased before Sept 8.",
+      "passages": [
+        {
+          "id": "soho-p4-index",
+          "label": "Index case Baby Frances Lewis at 40 Broad St & cesspool seepage",
+          "start": 234,
+          "end": 536,
+          "epistemicRole": "direct-observation"
+        },
+        {
+          "id": "soho-p5-cessation",
+          "label": "Contamination ceased after Sept 2 before handle removal",
+          "start": 668,
+          "end": 776,
+          "epistemicRole": "anomaly-evidence"
+        }
+      ],
+      "extractions": [
+        {
+          "id": "soho-ex-dist",
+          "fieldName": "Distance from 40 Broad St Cesspool to Pump Well",
+          "unit": "feet/inches",
+          "bbox": [
+            18,
+            52,
+            68,
+            15
+          ],
+          "magnifiedSnippet": "…decayed brick cesspool standing just [ 2 feet 8 inches ] from the lining of the Broad Street pump well…",
+          "votes": [
+            {
+              "model": "VLM-A (Qwen-VL)",
+              "value": "2 ft 8 in",
+              "confidence": 0.64
+            },
+            {
+              "model": "VLM-B (Gemini-Vision)",
+              "value": "2 ft 8 in",
+              "confidence": 0.66
+            },
+            {
+              "model": "VLM-C (InternVL)",
+              "value": "28 ft",
+              "confidence": 0.61
+            },
+            {
+              "model": "VLM-D (Pixtral)",
+              "value": "2 ft 8 in",
+              "confidence": 0.6
+            },
+            {
+              "model": "VLM-E (Llama-Vision)",
+              "value": "2 ft 3 in",
+              "confidence": 0.55
+            }
+          ],
+          "groundTruthValue": "2 ft 8 in",
+          "candidateOptions": [
+            "2 ft 3 in",
+            "2 ft 8 in",
+            "28 ft"
+          ],
+          "ambiguityReason": "Water smudge blurs 'feet' and closes '8'—ensemble drops below τ=0.78 and routes to historian.",
+          "passageId": "soho-p4-index"
+        }
+      ]
+    },
+    {
+      "id": "soho-doc-miasma-1854",
+      "title": "General Board of Health — Soho Plague-Pit Miasma Minutes (1854)",
+      "shelfmark": "GBH Cholera Committee Minutes (Sept 1854)",
+      "archiveName": "UK National Archives / Parliamentary Papers",
+      "sourceUrl": "https://www.ph.ucla.edu/epi/snow.html",
+      "recordedAt": "1854-09-04",
+      "validFrom": "1849-01-01",
+      "validTo": "1854-09-30",
+      "sourceType": "sanitary-report",
+      "authorPerspective": "Metropolitan Sanitary Establishment defending miasma orthodoxy",
+      "structuralBiasNote": "Conflates real city-scale correlation (lower elevation near the Thames) with airborne causality.",
+      "physicalCondition": {
+        "degradationSummary": "Clean parliamentary blue-book print.",
+        "restorationNote": "Minimal restoration needed.",
+        "inkFading": 0.12,
+        "stainLevel": 0.08
+      },
+      "text": "GENERAL BOARD OF HEALTH & METROPOLITAN SANITARY MINUTES (1854 — MIASMA HYPOTHESIS). Early parish notices attributed the sudden Soho mortality to noxious miasma—poisonous effluvia rising through cellar gratings from the ancient 1665 Great Plague pit supposed to lie beneath Broad Street. Dr. William Farr's earlier elevation law showed cholera mortality rose inversely with elevation above the Thames, which miasmatists cited as proof of heavier low-lying bad air. Subsequent 1855 parish excavation and Snow's water-company natural experiments refuted the airborne Soho plague-pit claim, showing elevation had acted as a spatial proxy for contaminated lower-Thames water intake pipes.",
+      "passages": [
+        {
+          "id": "soho-p6-retracted-miasma",
+          "label": "Retracted 1854 plague-pit miasma thesis",
+          "start": 84,
+          "end": 286,
+          "epistemicRole": "retracted-claim"
+        },
+        {
+          "id": "soho-p7-elevation-proxy",
+          "label": "Narrowed validity of Farr's elevation correlation",
+          "start": 287,
+          "end": 683,
+          "epistemicRole": "anomaly-evidence"
+        }
+      ],
+      "extractions": [
+        {
+          "id": "soho-ex-pit",
+          "fieldName": "Blamed Historical Site in Miasma Notice",
+          "unit": "site",
+          "bbox": [
+            14,
+            24,
+            70,
+            14
+          ],
+          "magnifiedSnippet": "…from the ancient 1665 Great Plague pit supposed to lie beneath Broad Street…",
+          "votes": [
+            {
+              "model": "VLM-A (Qwen-VL)",
+              "value": "1665 Plague Pit",
+              "confidence": 0.95
+            },
+            {
+              "model": "VLM-B (Gemini-Vision)",
+              "value": "1665 Plague Pit",
+              "confidence": 0.96
+            },
+            {
+              "model": "VLM-C (InternVL)",
+              "value": "1665 Plague Pit",
+              "confidence": 0.94
+            },
+            {
+              "model": "VLM-D (Pixtral)",
+              "value": "1665 Plague Pit",
+              "confidence": 0.92
+            },
+            {
+              "model": "VLM-E (Llama-Vision)",
+              "value": "1665 Plague Pit",
+              "confidence": 0.91
+            }
+          ],
+          "groundTruthValue": "1665 Plague Pit",
+          "candidateOptions": [
+            "1665 Plague Pit",
+            "1832 Gasworks",
+            "Thames Dock"
+          ],
+          "ambiguityReason": "Unanimous 5/5 ensemble agreement; auto-accepted.",
+          "passageId": "soho-p6-retracted-miasma"
+        }
+      ]
+    }
+  ],
+  "initialLedger": [
+    {
+      "id": "soho-f1-controls",
+      "subject": "Poland St Workhouse & Lion Brewery",
+      "predicate": "escaped_local_mortality_via_private_supply",
+      "object": "5/535 workhouse deaths and 0/70 brewery deaths inside the outbreak zone",
+      "validFrom": "1854-08-31",
+      "validTo": "1854-09-10",
+      "recordedAt": "1855-01-15",
+      "passageId": "soho-p2-controls",
+      "documentId": "soho-doc-snow-1855",
+      "confidence": 0.98,
+      "eraTag": "1854-outbreak"
+    },
+    {
+      "id": "soho-f2-eley",
+      "subject": "37 Broad St Factory & Hampstead Widow",
+      "predicate": "suffered_cholera_from_carted_broad_st_water",
+      "object": "18/200 factory workers & Susannah Eley 3 miles away in cholera-free Hampstead",
+      "validFrom": "1854-08-31",
+      "validTo": "1854-09-08",
+      "recordedAt": "1855-01-15",
+      "passageId": "soho-p3-eley",
+      "documentId": "soho-doc-snow-1855",
+      "confidence": 0.97,
+      "eraTag": "1854-outbreak"
+    },
+    {
+      "id": "soho-f3-retracted-miasma",
+      "subject": "1854 General Board of Health Notice",
+      "predicate": "attributes_soho_cholera_to",
+      "object": "airborne miasma from the 1665 Great Plague pit",
+      "validFrom": "1854-09-01",
+      "validTo": "1854-09-30",
+      "recordedAt": "1854-09-04",
+      "retractedAt": "1855-07-25",
+      "retractedBy": "Snow (1855) & St. James Parish Inquiry (Whitehead 1855)",
+      "retractionReason": "Refuted by Workhouse/Brewery negative controls, Hampstead natural experiment, and 40 Broad St cesspool excavation.",
+      "passageId": "soho-p6-retracted-miasma",
+      "documentId": "soho-doc-miasma-1854",
+      "confidence": 0.1,
+      "eraTag": "1854-retracted"
+    },
+    {
+      "id": "soho-f4-handle-date",
+      "subject": "Broad Street Pump Handle Removal",
+      "predicate": "occurred_after_primary_peak_decline",
+      "object": "Handle removed Sept 8 when fatal attacks had already dropped from 143 (Sept 1) to 12 (Sept 8)",
+      "validFrom": "1854-09-08",
+      "validTo": "1854-09-30",
+      "recordedAt": "1855-01-15",
+      "passageId": "soho-p1-table1",
+      "documentId": "soho-doc-snow-1855",
+      "confidence": 0.99,
+      "eraTag": "1854-post-handle"
+    },
+    {
+      "id": "soho-f5-index",
+      "subject": "40 Broad Street Cesspool (Baby Frances Lewis)",
+      "predicate": "contaminated_pump_well_until_sept_2",
+      "object": "Percolation across 2 ft 8 in brick barrier; infant died Sept 2 ending fresh input",
+      "validFrom": "1854-08-28",
+      "validTo": "1854-09-02",
+      "recordedAt": "1855-07-25",
+      "passageId": "soho-p4-index",
+      "documentId": "soho-doc-vestry-1855",
+      "confidence": 0.96,
+      "eraTag": "1854-outbreak"
+    }
+  ],
+  "claimPrompts": [
+    {
+      "id": "soho-c1",
+      "statement": "Everyday workplace and household drink routines created decisive natural controls: Lion Brewery men (beer/deep well) and Workhouse inmates (private well) escaped the outbreak while breathing the exact same Broad Street air.",
+      "targetYear": 1854,
+      "supportingPassageIds": [
+        "soho-p2-controls",
+        "soho-p3-eley"
+      ],
+      "contradictingPassageIds": [],
+      "hasTemporalViolation": false,
+      "explanation": "Corroborated simultaneously by negative controls inside the outbreak zone and the positive Hampstead water-carting case."
+    },
+    {
+      "id": "soho-c2",
+      "statement": "Removing the Broad Street pump handle on September 8, 1854 caused the dramatic collapse in daily fatal attacks from 143 on September 1 down to 12 on September 8.",
+      "targetYear": 1854,
+      "supportingPassageIds": [],
+      "contradictingPassageIds": [
+        "soho-p1-table1",
+        "soho-p5-cessation"
+      ],
+      "hasTemporalViolation": true,
+      "temporalViolationKind": "anachronism",
+      "explanation": "Causality-interval violation: Sept 8 is strictly AFTER the Sept 1–7 decline; Baby Frances's death on Sept 2 and resident flight already ended the primary wave."
+    },
+    {
+      "id": "soho-c3",
+      "statement": "The Soho outbreak resulted from poisonous air escaping the 1665 Great Plague pit beneath Broad Street.",
+      "targetYear": 1854,
+      "supportingPassageIds": [],
+      "contradictingPassageIds": [
+        "soho-p6-retracted-miasma",
+        "soho-p2-controls"
+      ],
+      "hasTemporalViolation": true,
+      "temporalViolationKind": "retracted-source",
+      "explanation": "Retracted 1854 hypothesis contradicted by both negative controls and the 1855 cesspool excavation."
+    }
+  ],
+  "hegelArc": {
+    "initialAssumption": {
+      "id": "soho-h0",
+      "title": "Single-Stroke Legend (Miasma vs. Magic Handle)",
+      "statement": "Either airborne miasma explained low-elevation cholera, or removing the Broad Street pump handle on Sept 8 single-handedly ended the primary epidemic.",
+      "originalDomain": "All 1854 Soho cholera mortality and London elevation correlations",
+      "explainedFactIds": [
+        "soho-f1-controls",
+        "soho-f2-eley"
+      ]
+    },
+    "anomalyPassageId": "soho-p1-table1",
+    "anomalySummary": "Snow's own Table I proves daily fatal attacks plunged from 143 (Sept 1) to 12 (Sept 8) BEFORE the handle was removed, while Farr's elevation law still correlated across London because low-lying districts received polluted lower-Thames water.",
+    "sublationOptions": [
+      {
+        "id": "soho-sub-narrow",
+        "label": "Narrow both Farr's correlation & handle removal to their exact valid causal domains",
+        "narrowedOldDomain": "Farr's elevation law holds as a proxy where water intakes track altitude; Sept 8 handle removal prevented a secondary wave once Soho residents returned",
+        "liftedInvariant": "Transmission vector isolation via negative controls + strict onset-vs-intervention temporal ordering",
+        "newStatement": "Waterborne faecal contamination from 40 Broad St drove the primary wave (which waned after Sept 2 as input stopped and residents fled), while Sept 8 handle removal prevented re-ignition—and Farr's elevation curve survived as a spatial proxy for river-intake quality.",
+        "newlyExplainedFactIds": [
+          "soho-f4-handle-date",
+          "soho-f5-index"
+        ],
+        "preservesOldDomain": true,
+        "critique": "Textbook Hegelian sublation: preserves what was empirically real in both prior accounts inside narrowed domains while capturing the exact temporal and causal mechanism."
+      },
+      {
+        "id": "soho-sub-miasma",
+        "label": "Conclude Snow was wrong because the epidemic fell before Sept 8",
+        "narrowedOldDomain": "None",
+        "liftedInvariant": "Epidemics end spontaneously by weather",
+        "newStatement": "Because deaths fell before Sept 8, water was not the vector.",
+        "newlyExplainedFactIds": [
+          "soho-f4-handle-date"
+        ],
+        "preservesOldDomain": false,
+        "critique": "Destroys explanatory coverage of the Workhouse (5/535), Brewery (0/70), and Hampstead Susannah Eley controls!"
+      }
+    ],
+    "correctSublationId": "soho-sub-narrow"
+  },
+  "spatialModel": {
+    "blockTitle": "Broad Street / Golden Square Block (Soho, Sept 1854)",
+    "mapAttribution": "John Snow's 1855 Broad Street Voronoi / Dot Map & St. James Parish Vestry Excavation Plan",
+    "eras": [
+      {
+        "id": "era-sep1",
+        "label": "Sept 1 Peak Exposure",
+        "year": 1854,
+        "summary": "40 Broad St cesspool actively seeping into pump well; 143 fatal attacks on Sept 1 alone."
+      },
+      {
+        "id": "era-sep9",
+        "label": "Sept 9 Post-Handle",
+        "year": 1854,
+        "summary": "Handle removed Sept 8; secondary re-infection blocked as returning residents use alternative pumps."
+      }
+    ],
+    "parcels": [
+      {
+        "id": "soho-lot-pump",
+        "label": "Broad Street Public Pump & 40 Broad St Cesspool",
+        "kind": "water-source",
+        "x": 410,
+        "y": 200,
+        "w": 180,
+        "h": 110,
+        "geometryStatus": "documented-intact",
+        "sourceCitation": "Snow 1855 Map & Whitehead 1855 Excavation (2 ft 8 in)",
+        "eraStates": [
+          {
+            "eraId": "era-sep1",
+            "occupants": 1,
+            "metricValue": 143,
+            "metricLabel": "peak fatal attacks/day",
+            "conditionTag": "acute-risk",
+            "summary": "Active faecal seepage from 40 Broad St cesspool."
+          },
+          {
+            "eraId": "era-sep9",
+            "occupants": 0,
+            "metricValue": 4,
+            "metricLabel": "residual attacks/day",
+            "conditionTag": "reformed",
+            "summary": "Handle locked off Sept 8; blocks secondary return wave."
+          }
+        ]
+      },
+      {
+        "id": "soho-lot-workhouse",
+        "label": "Poland Street Workhouse (Negative Control)",
+        "kind": "institution",
+        "x": 50,
+        "y": 50,
+        "w": 300,
+        "h": 170,
+        "geometryStatus": "documented-intact",
+        "sourceCitation": "Snow 1855, p. 42 (535 inmates, 5 deaths)",
+        "eraStates": [
+          {
+            "eraId": "era-sep1",
+            "occupants": 535,
+            "metricValue": 0.9,
+            "metricLabel": "% mortality (private well)",
+            "conditionTag": "protected-control",
+            "summary": "Surrounded by fatal streets, yet shielded by private well + Grand Junction mains."
+          },
+          {
+            "eraId": "era-sep9",
+            "occupants": 530,
+            "metricValue": 0.9,
+            "metricLabel": "% mortality (private well)",
+            "conditionTag": "protected-control",
+            "summary": "Control rate remains <1% throughout outbreak."
+          }
+        ]
+      },
+      {
+        "id": "soho-lot-brewery",
+        "label": "Lion Brewery / Huggins (Negative Control)",
+        "kind": "workplace",
+        "x": 640,
+        "y": 50,
+        "w": 300,
+        "h": 170,
+        "geometryStatus": "documented-intact",
+        "sourceCitation": "Snow 1855, p. 42 (~70 workmen, 0 deaths)",
+        "eraStates": [
+          {
+            "eraId": "era-sep1",
+            "occupants": 70,
+            "metricValue": 0,
+            "metricLabel": "% mortality (malt liquor + well)",
+            "conditionTag": "protected-control",
+            "summary": "Adjacent to pump; men drank beer allowance and private deep well."
+          },
+          {
+            "eraId": "era-sep9",
+            "occupants": 70,
+            "metricValue": 0,
+            "metricLabel": "% mortality",
+            "conditionTag": "protected-control",
+            "summary": "Zero fatal cases despite breathing identical Broad St air."
+          }
+        ]
+      },
+      {
+        "id": "soho-lot-eley",
+        "label": "37 Broad St — Eley Percussion Cap Factory",
+        "kind": "workplace",
+        "x": 50,
+        "y": 340,
+        "w": 410,
+        "h": 150,
+        "geometryStatus": "documented-intact",
+        "sourceCitation": "Snow 1855, p. 43 (~200 workers, 18 deaths)",
+        "eraStates": [
+          {
+            "eraId": "era-sep1",
+            "occupants": 200,
+            "metricValue": 9,
+            "metricLabel": "% mortality (2 Broad St tubs)",
+            "conditionTag": "acute-risk",
+            "summary": "Two drinking tubs kept filled directly from Broad Street pump."
+          },
+          {
+            "eraId": "era-sep9",
+            "occupants": 182,
+            "metricValue": 0.5,
+            "metricLabel": "% post-handle risk",
+            "conditionTag": "reformed",
+            "summary": "Pump disabled; workplace tubs switch source."
+          }
+        ]
+      },
+      {
+        "id": "soho-lot-hampstead",
+        "label": "Hampstead Carted-Water Household (3 mi North)",
+        "kind": "residential",
+        "x": 520,
+        "y": 340,
+        "w": 420,
+        "h": 150,
+        "geometryStatus": "reconstructed-inferred",
+        "sourceCitation": "Schematic remote inset — Susannah Eley & Islington niece (Snow 1855, p. 44)",
+        "eraStates": [
+          {
+            "eraId": "era-sep1",
+            "occupants": 2,
+            "metricValue": 100,
+            "metricLabel": "% fatal (carted bottle)",
+            "conditionTag": "acute-risk",
+            "summary": "Clean Hampstead hill air, yet fatal cholera from carted Broad St water."
+          },
+          {
+            "eraId": "era-sep9",
+            "occupants": 0,
+            "metricValue": 0,
+            "metricLabel": "carting ceased",
+            "conditionTag": "reformed",
+            "summary": "Isolates water consumption from neighbourhood air completely."
+          }
+        ]
+      }
+    ],
+    "changeQueries": [
+      {
+        "id": "soho-q1-controls",
+        "query": "Which Broad Street parcels prove airborne miasma cannot explain the spatial distribution of deaths?",
+        "targetParcelIds": [
+          "soho-lot-workhouse",
+          "soho-lot-brewery",
+          "soho-lot-hampstead"
+        ],
+        "epochFrom": "era-sep1",
+        "epochTo": "era-sep9",
+        "explanation": "Workhouse (0.9%) and Lion Brewery (0%) sat inside the Soho airshed with private water, whereas Susannah Eley died 3 miles away in fresh Hampstead air from carted Broad St water."
+      }
+    ],
+    "defaultSeed": 18540908,
+    "horizonDays": 14,
+    "levers": [
+      {
+        "id": "handle_removal_day",
+        "label": "Pump Handle Removal Day (Day 1 = Aug 31)",
+        "unit": "day",
+        "min": 1,
+        "max": 14,
+        "step": 1,
+        "defaultValue": 9,
+        "historicalReferenceNote": "Day 9 = Sept 8, 1854 (historical); Day 2 = Sept 1 counterfactual early removal."
+      },
+      {
+        "id": "private_well_shield",
+        "label": "Workhouse & Brewery Private Well Active",
+        "unit": "0=off / 1=on",
+        "min": 0,
+        "max": 1,
+        "step": 1,
+        "defaultValue": 1,
+        "historicalReferenceNote": "1 = historical negative controls intact; 0 = counterfactual where controls drank Broad St water."
+      }
+    ],
+    "agentArchetypes": [
+      {
+        "id": "soho-arch-factory",
+        "name": "Eley Factory & Broad St Pump Drinkers",
+        "parcelId": "soho-lot-eley",
+        "count": 200,
+        "baseIncomePerDay": 24,
+        "baseFixedCostPerDay": 2,
+        "baseShelterCostPerDay": 5,
+        "baseSubsistenceCostPerDay": 11,
+        "baseRiskExposure": 0.022,
+        "calorieFloor": 1900,
+        "baseCaloriesPerDay": 2200,
+        "walkRadiusMinutes": 3,
+        "leverEffects": [
+          {
+            "leverId": "handle_removal_day",
+            "target": "riskExposure",
+            "coefficient": -0.02,
+            "activeFromLeverDay": true
+          }
+        ]
+      },
+      {
+        "id": "soho-arch-controls",
+        "name": "Workhouse & Brewery Negative Controls",
+        "parcelId": "soho-lot-brewery",
+        "count": 150,
+        "baseIncomePerDay": 20,
+        "baseFixedCostPerDay": 1,
+        "baseShelterCostPerDay": 4,
+        "baseSubsistenceCostPerDay": 10,
+        "baseRiskExposure": 0.0008,
+        "calorieFloor": 1900,
+        "baseCaloriesPerDay": 2300,
+        "walkRadiusMinutes": 2,
+        "leverEffects": [
+          {
+            "leverId": "private_well_shield",
+            "target": "riskExposure",
+            "coefficient": -0.018
+          }
+        ]
+      }
+    ],
+    "conservationLaws": [
+      {
+        "id": "soho-law-attack",
+        "name": "Outbreak Attack-Rate Bound",
+        "formulaDescription": "Cumulative cohort attack rate stays ≤ 12% when handle is removed early or controls hold.",
+        "thresholdLabel": "≤ 12% cumulative",
+        "criticalValue": 12,
+        "comparator": "<=",
+        "unit": "%"
+      }
+    ]
+  },
+  "docentEntries": [
+    {
+      "id": "soho-docent-1",
+      "queryType": "define",
+      "label": "What is a 'negative control' in historical epidemiology?",
+      "noviceAnswer": "A group sitting right inside the danger zone that does NOT get the suspected cause—so if they stay healthy, you know the surrounding air isn't what killed everyone.",
+      "practitionerAnswer": "Poland Street Workhouse (535 inmates) and Lion Brewery (70 men) share geography, weather, and airshed with Broad Street victims while differing strictly in drinking-water supply.",
+      "specialistAnswer": "Snow paired within-zone negative controls with a distal positive natural experiment (Susannah Eley in Hampstead), establishing a double dissociation that falsified miasma without yet observing Vibrio cholerae.",
+      "citedPassageIds": [
+        "soho-p2-controls",
+        "soho-p3-eley"
+      ]
+    },
+    {
+      "id": "soho-docent-2",
+      "queryType": "counter-evidence",
+      "label": "Why do historians caution against saying 'removing the handle stopped the epidemic'?",
+      "noviceAnswer": "Because Snow's own daily table shows deaths peaked on Sept 1 (143) and had already dropped to 12 by Sept 8 when the handle came off.",
+      "practitionerAnswer": "Checking onset dates against intervention dates (Allen interval algebra) reveals Baby Frances died Sept 2 and residents fled, causing the steep Sept 2–7 fall; the Sept 8 handle removal prevented a second wave.",
+      "specialistAnswer": "See Snow (1855) Table I and Whitehead's Vestry Report: separating primary-wave cessation from secondary-wave prevention is a classic model for causal attribution under time-varying exposure.",
+      "citedPassageIds": [
+        "soho-p1-table1",
+        "soho-p5-cessation"
+      ]
+    }
+  ],
+  "transferProbes": [
+    {
+      "id": "soho-tr-1",
+      "skill": "corroboration",
+      "unseenExcerptTitle": "Pre-Launch O-Ring Teleconference Summary (Jan 27, 1986 — Engineering Forensics Transfer)",
+      "unseenExcerptSource": "Rogers Commission Report (1986), Vol. 1, Ch. V",
+      "unseenExcerptDate": "1986-01-27",
+      "unseenExcerptText": "Managers reviewed a chart plotting only the 7 prior Shuttle launches that experienced O-ring thermal distress (ranging from 53°F to 75°F) and concluded there was no obvious temperature trend, omitting the 17 zero-distress flights clustered above 65°F.",
+      "question": "How does this 1986 aerospace engineering failure mirror the exact methodological error Snow avoided in 1854 Soho?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omitting zero-incident controls (successful high-temperature flights, analogous to Snow's Brewery & Workhouse controls) blinds analysts to the true causal variable.",
+          "isCorrect": true,
+          "feedback": "Cross-domain transfer achieved! Whether in 1854 epidemiology or 1986 rocket engineering, selecting on the dependent variable without negative controls hides the causal mechanism."
+        },
+        {
+          "id": "b",
+          "text": "Spacecraft engineering cannot use historical data tables.",
+          "isCorrect": false,
+          "feedback": "Both domains rely on structured observational tables with proper control groups."
+        },
+        {
+          "id": "c",
+          "text": "Seven data points is always sufficient without controls.",
+          "isCorrect": false,
+          "feedback": "Plotting only failure cases hid the 100% failure rate below 65°F vs low failure rate above 65°F."
+        }
+      ]
+    },
+    {
+      "id": "soho-tr-2",
+      "skill": "anachronism",
+      "unseenExcerptTitle": "Documentary Script Draft on 1854 Soho",
+      "unseenExcerptSource": "Synthetic Draft Audit",
+      "unseenExcerptDate": "1854-09-08",
+      "unseenExcerptText": "On September 7, 1854, John Snow presented St. James Vestrymen with microscope cultures of Robert Koch's Vibrio cholerae bacteria isolated from the Broad Street well.",
+      "question": "What bi-temporal violation invalidates this script?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anachronism: Robert Koch did not isolate Vibrio cholerae until 1883 (29 years after 1854); Snow argued from epidemiological distribution and controls without a bacterial culture.",
+          "isCorrect": true,
+          "feedback": "Correct! Snow's brilliance was establishing causal transmission purely from spatial routines and negative controls decades before germ-theory culturing."
+        },
+        {
+          "id": "b",
+          "text": "John Snow never attended the St. James Vestry meeting.",
+          "isCorrect": false,
+          "feedback": "Snow did address the St. James Board of Guardians on Sept 7, 1854—the anachronism is attributing Koch's 1883 bacteriology to 1854."
+        },
+        {
+          "id": "c",
+          "text": "Broad Street had no public water pump.",
+          "isCorrect": false,
+          "feedback": "The Broad Street pump stood outside 40 Broad Street (now Broadwick Street)."
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "id": "soho-bib-1",
+      "citation": "Snow, J. (1855). On the Mode of Communication of Cholera (2nd ed.). London: John Churchill.",
+      "archiveOrPublisher": "John Churchill / UCLA Department of Epidemiology Archive",
+      "year": 1855,
+      "url": "https://www.ph.ucla.edu/epi/snow/snowbook.html",
+      "provenanceNote": "Primary treatise containing Table I daily onset counts, dot map, and Workhouse/Brewery/Hampstead case studies."
+    },
+    {
+      "id": "soho-bib-2",
+      "citation": "Whitehead, H., & Cholera Inquiry Committee (1855). Report on the Cholera Outbreak in the Parish of St. James, Westminster, During the Autumn of 1854. London: J. Churchill.",
+      "archiveOrPublisher": "St. James Vestry / Wellcome Collection",
+      "year": 1855,
+      "url": "https://www.ph.ucla.edu/epi/snow/whitehead.html",
+      "provenanceNote": "Independent parish inquiry locating index case Baby Frances Lewis at 40 Broad St and excavating the leaking cesspool."
+    }
+  ]
+}

@@ -1,0 +1,974 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "sg-kreta-ayer-1901",
+  "title": "Singapore, 1901–1907: Kreta Ayer Shophouse & Rickshaw Coolie",
+  "subtitle": "Why municipal cubicle clearances failed to free working-class budgets in colonial Chinatown",
+  "domain": "social-history",
+  "eraLabel": "1901–1907",
+  "locationLabel": "Kreta Ayer, Singapore",
+  "focalQuestion": "Why did rickshaw pullers keep crowding into windowless 7×6 ft Kreta Ayer cubicles even after colonial authorities condemned them as lethal?",
+  "currency": {
+    "code": "SSD",
+    "symbol": "¢",
+    "unitLabel": "Straits cents",
+    "decimals": 1
+  },
+  "documents": [
+    {
+      "id": "sg-doc-municipal-1901",
+      "title": "Straits Settlements Blue Book & Jinrikisha Dept Returns (1901)",
+      "shelfmark": "CO 275 / SSBB 1901, Town Division Tables",
+      "archiveName": "National Archives of Singapore / Colonial Office Records",
+      "sourceUrl": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=27d04e05-03f3-4d28-8087-c73e29199c62",
+      "recordedAt": "1901-12-31",
+      "validFrom": "1901-01-01",
+      "validTo": "1901-12-31",
+      "sourceType": "municipal-register",
+      "authorPerspective": "Colonial Municipal Registrar & Jinrikisha Licensing Office",
+      "structuralBiasNote": "Tracks licensed vehicles and official averages accurately, but undercounts unlicensed sub-renters, off-book secret-society levies, and days lost to fever or monsoon rain.",
+      "physicalCondition": {
+        "degradationSummary": "Letterpress tabular folio with damp-stained right margin and smudged cent numerals.",
+        "restorationNote": "RealHDR tone-curve lifts foxed iron-gall contrast while preserving bleed artifacts around '25' vs '75'.",
+        "inkFading": 0.42,
+        "stainLevel": 0.35
+      },
+      "text": "MUNICIPAL COMMISSION OF SINGAPORE — JINRIKISHA DEPARTMENT & STRAITS SETTLEMENTS BLUE BOOK (1901). Returns for the Town Division record 17,640 licensed jinrikisha pullers operating in day and night shifts across Kreta Ayer, Tanjong Pagar, and Rochor. Pullers rarely own their vehicles; depot keepers collect a fixed shift hire of 25 Straits cents in advance before the puller retains any fare. Gross daily receipts average 85 to 95 cents on dry days, falling below 60 cents during monsoon squalls. Wholesale No. 2 Siam rice stands at 5.5 cents per kati; a manual puller requires at least two katis of rice plus salted fish, fuel, and tea, costing 32 to 38 cents daily. Following the 1888 Verandah Riots, municipal notices continued to restrict five-foot-way hawking and street sleeping without altering depot shift hours.",
+      "passages": [
+        {
+          "id": "sg-p1-hire",
+          "label": "Fixed daily rickshaw hire (25 cents upfront)",
+          "start": 285,
+          "end": 392,
+          "epistemicRole": "official-aggregate"
+        },
+        {
+          "id": "sg-p2-fares",
+          "label": "Gross daily fares & monsoon volatility",
+          "start": 393,
+          "end": 496,
+          "epistemicRole": "official-aggregate"
+        },
+        {
+          "id": "sg-p3-rice",
+          "label": "Daily subsistence rice & food floor",
+          "start": 553,
+          "end": 667,
+          "epistemicRole": "direct-observation"
+        }
+      ],
+      "extractions": [
+        {
+          "id": "sg-ex-hire",
+          "fieldName": "Fixed Shift Rickshaw Hire",
+          "unit": "Straits cents/day",
+          "bbox": [
+            14,
+            34,
+            72,
+            16
+          ],
+          "magnifiedSnippet": "…fixed shift hire of [ 25 ] Straits cents in advance (smudged serif on '2' mimics '7' at 150 dpi)…",
+          "votes": [
+            {
+              "model": "VLM-A (Qwen-VL)",
+              "value": "25 cents",
+              "confidence": 0.64
+            },
+            {
+              "model": "VLM-B (Gemini-Vision)",
+              "value": "25 cents",
+              "confidence": 0.68
+            },
+            {
+              "model": "VLM-C (InternVL)",
+              "value": "75 cents",
+              "confidence": 0.61
+            },
+            {
+              "model": "VLM-D (Pixtral)",
+              "value": "25 cents",
+              "confidence": 0.58
+            },
+            {
+              "model": "VLM-E (Llama-Vision)",
+              "value": "75 cents",
+              "confidence": 0.55
+            }
+          ],
+          "groundTruthValue": "25 cents",
+          "candidateOptions": [
+            "15 cents",
+            "25 cents",
+            "75 cents"
+          ],
+          "ambiguityReason": "Foxing stain across top loop of '2' splits the 5-VLM ensemble 3–2 between '25 cents' and '75 cents'.",
+          "passageId": "sg-p1-hire"
+        },
+        {
+          "id": "sg-ex-food",
+          "fieldName": "Daily Subsistence Food Cost",
+          "unit": "Straits cents/day",
+          "bbox": [
+            12,
+            62,
+            76,
+            14
+          ],
+          "magnifiedSnippet": "…two katis of rice plus salted fish, fuel, and tea, costing 32 to 38 cents daily…",
+          "votes": [
+            {
+              "model": "VLM-A (Qwen-VL)",
+              "value": "32–38 cents",
+              "confidence": 0.94
+            },
+            {
+              "model": "VLM-B (Gemini-Vision)",
+              "value": "32–38 cents",
+              "confidence": 0.96
+            },
+            {
+              "model": "VLM-C (InternVL)",
+              "value": "32–38 cents",
+              "confidence": 0.92
+            },
+            {
+              "model": "VLM-D (Pixtral)",
+              "value": "32–38 cents",
+              "confidence": 0.95
+            },
+            {
+              "model": "VLM-E (Llama-Vision)",
+              "value": "32–38 cents",
+              "confidence": 0.91
+            }
+          ],
+          "groundTruthValue": "32–38 cents",
+          "candidateOptions": [
+            "18–22 cents",
+            "32–38 cents",
+            "55–60 cents"
+          ],
+          "ambiguityReason": "Clean typeset line; unanimous 5/5 ensemble agreement auto-accepted.",
+          "passageId": "sg-p3-rice"
+        }
+      ]
+    },
+    {
+      "id": "sg-doc-simpson-1907",
+      "title": "W. J. Simpson — Report on the Sanitary Condition of Singapore (1907)",
+      "shelfmark": "CO 273 / Simpson 1907, pp. 18–34",
+      "archiveName": "Colonial Office / NUS Libraries Digital Archive",
+      "sourceUrl": "https://libportal.nus.edu.sg/",
+      "recordedAt": "1907-06-15",
+      "validFrom": "1906-06-01",
+      "validTo": "1912-12-31",
+      "sourceType": "sanitary-report",
+      "authorPerspective": "Professor of Hygiene, King's College London (commissioned colonial sanitary expert)",
+      "structuralBiasNote": "Meticulous physical measurements of cubicles and mortality, yet frames Chinatown primarily through British sanitary-engineering norms rather than coolie remittance obligations.",
+      "physicalCondition": {
+        "degradationSummary": "Fold-creased imperial quarto with darkened crease across cubicle dimension line.",
+        "restorationNote": "RealHDR de-shadows gutter fold without flattening original paper grain.",
+        "inkFading": 0.31,
+        "stainLevel": 0.28
+      },
+      "text": "PROF. W. J. SIMPSON — REPORT ON THE SANITARY CONDITION OF SINGAPORE (LONDON: WATERLOW & SONS, 1907). Inspection of Kreta Ayer and Chinatown shophouses reveals deep, narrow brick tenements built back-to-back without rear service lanes. Upper floors are partitioned by wooden boards into windowless cubicles measuring roughly 7 ft by 6 ft, each holding two to four coolies in bunked tiers or day-night bed shifts. Earlier 1899 municipal health minutes attributed high phthisis and beriberi mortality chiefly to 'voluntary coolie congregation and indifference to ventilation'. Direct house-to-house measurements refute that view: overcrowding is structurally enforced by high urban ground rents and lack of back-lane light shafts. The 1907 sanitary recommendations propose opening back lanes and demolishing interior cubicles, noting that clearances without low-rent replacement near workplaces risk pushing displaced tenants into adjacent alleys.",
+      "passages": [
+        {
+          "id": "sg-p4-cubicles",
+          "label": "Windowless 7×6 ft cubicle subdivision",
+          "start": 267,
+          "end": 411,
+          "epistemicRole": "direct-observation"
+        },
+        {
+          "id": "sg-p5-retracted-1899",
+          "label": "Retracted 1899 'voluntary congregation' thesis",
+          "start": 412,
+          "end": 573,
+          "epistemicRole": "retracted-claim"
+        },
+        {
+          "id": "sg-p6-1907-clearances",
+          "label": "1907 back-lane demolition & displacement warning",
+          "start": 728,
+          "end": 944,
+          "epistemicRole": "statutory-rule"
+        }
+      ],
+      "extractions": [
+        {
+          "id": "sg-ex-cubicle",
+          "fieldName": "Standard Interior Cubicle Footprint",
+          "unit": "feet",
+          "bbox": [
+            18,
+            38,
+            66,
+            15
+          ],
+          "magnifiedSnippet": "…windowless cubicles measuring roughly [ 7 ft by 6 ft ], each holding two to four coolies…",
+          "votes": [
+            {
+              "model": "VLM-A (Qwen-VL)",
+              "value": "7 ft × 6 ft",
+              "confidence": 0.66
+            },
+            {
+              "model": "VLM-B (Gemini-Vision)",
+              "value": "7 ft × 6 ft",
+              "confidence": 0.62
+            },
+            {
+              "model": "VLM-C (InternVL)",
+              "value": "1 ft × 6 ft",
+              "confidence": 0.59
+            },
+            {
+              "model": "VLM-D (Pixtral)",
+              "value": "7 ft × 8 ft",
+              "confidence": 0.57
+            },
+            {
+              "model": "VLM-E (Llama-Vision)",
+              "value": "7 ft × 6 ft",
+              "confidence": 0.63
+            }
+          ],
+          "groundTruthValue": "7 ft × 6 ft",
+          "candidateOptions": [
+            "1 ft × 6 ft",
+            "7 ft × 6 ft",
+            "7 ft × 8 ft"
+          ],
+          "ambiguityReason": "Vertical crease cuts across '7' and ink spot closes '6' into '8'; ensemble drops below τ=0.78 and routes to historian.",
+          "passageId": "sg-p4-cubicles"
+        }
+      ]
+    },
+    {
+      "id": "sg-doc-coroner-1901",
+      "title": "Kreta Ayer Tenancy & Shift-Handover Deposition Summary (1901)",
+      "shelfmark": "AD 044 / Coroner's Inquests & Warren (1986) Ch. 4–6",
+      "archiveName": "Singapore Coroner's Records / Social History Corpus",
+      "sourceUrl": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=27d04e05-03f3-4d28-8087-c73e29199c62",
+      "recordedAt": "1901-09-14",
+      "validFrom": "1900-01-01",
+      "validTo": "1905-12-31",
+      "sourceType": "coroner-inquest",
+      "authorPerspective": "Sworn depositions from Henghua lodging-house mates and pullers recorded through court interpreters",
+      "structuralBiasNote": "Captures lived constraints invisible in colonial policy memos, though mediated by court translation and filtered toward fatal or disputed incidents.",
+      "physicalCondition": {
+        "degradationSummary": "Hand-copied foolscap docket with crisp clerks' ledger figures.",
+        "restorationNote": "High legibility; minimal restoration needed.",
+        "inkFading": 0.18,
+        "stainLevel": 0.14
+      },
+      "text": "CORONER'S INQUEST & KRETA AYER TENANCY DEPOSITION SUMMARY (SAGO LANE / SMITH STREET, 1901; CF. WARREN, RICKSHAW COOLIE). Witnesses from the Henghua kongsi lodging house at Sago Lane depose that a shared plank-cubicle berth costs $2.10 per month (7 cents/day), paid strictly on the first of the lunar month. Day-shift vehicles must be collected from the Victoria Street / Kreta Ayer depot at 5:30 AM and returned by 5:30 PM; living further than 12 minutes' walk forfeits the shift queue to another puller. When municipal inspectors cleared five-foot-way sleeping mats in 1901 without lowering depot hire or providing nearby dormitories, surviving pullers paid 35% more for remaining interior berths and cut midday rice rations to avoid default.",
+      "passages": [
+        {
+          "id": "sg-p7-radius",
+          "label": "5:30 AM depot shift handover & 12-min walk lock",
+          "start": 307,
+          "end": 504,
+          "epistemicRole": "anomaly-evidence"
+        },
+        {
+          "id": "sg-p8-displacement",
+          "label": "1901 clearance rent spike & calorie compression",
+          "start": 505,
+          "end": 743,
+          "epistemicRole": "anomaly-evidence"
+        }
+      ],
+      "extractions": [
+        {
+          "id": "sg-ex-berth",
+          "fieldName": "Monthly Shared Cubicle Berth Rent",
+          "unit": "Straits dollars/month",
+          "bbox": [
+            14,
+            24,
+            70,
+            14
+          ],
+          "magnifiedSnippet": "…shared plank-cubicle berth costs $2.10 per month (7 cents/day)…",
+          "votes": [
+            {
+              "model": "VLM-A (Qwen-VL)",
+              "value": "$2.10/mo (7¢/day)",
+              "confidence": 0.93
+            },
+            {
+              "model": "VLM-B (Gemini-Vision)",
+              "value": "$2.10/mo (7¢/day)",
+              "confidence": 0.95
+            },
+            {
+              "model": "VLM-C (InternVL)",
+              "value": "$2.10/mo (7¢/day)",
+              "confidence": 0.91
+            },
+            {
+              "model": "VLM-D (Pixtral)",
+              "value": "$2.10/mo (7¢/day)",
+              "confidence": 0.92
+            },
+            {
+              "model": "VLM-E (Llama-Vision)",
+              "value": "$2.10/mo (7¢/day)",
+              "confidence": 0.9
+            }
+          ],
+          "groundTruthValue": "$2.10/mo (7¢/day)",
+          "candidateOptions": [
+            "$0.90/mo (3¢/day)",
+            "$2.10/mo (7¢/day)",
+            "$4.50/mo (15¢/day)"
+          ],
+          "ambiguityReason": "Unanimous 5/5 ensemble agreement; auto-accepted.",
+          "passageId": "sg-p7-radius"
+        }
+      ]
+    }
+  ],
+  "initialLedger": [
+    {
+      "id": "sg-f1-hire",
+      "subject": "Kreta Ayer jinrikisha puller",
+      "predicate": "pays_upfront_shift_hire",
+      "object": "25 Straits cents/day before keeping fares",
+      "validFrom": "1901-01-01",
+      "validTo": "1905-12-31",
+      "recordedAt": "1901-12-31",
+      "passageId": "sg-p1-hire",
+      "documentId": "sg-doc-municipal-1901",
+      "confidence": 0.94,
+      "eraTag": "1901-baseline"
+    },
+    {
+      "id": "sg-f2-food",
+      "subject": "Manual rickshaw puller",
+      "predicate": "requires_daily_subsistence_floor",
+      "object": "32–38 Straits cents/day (≥2 katis rice + fish/fuel)",
+      "validFrom": "1901-01-01",
+      "validTo": "1905-12-31",
+      "recordedAt": "1901-12-31",
+      "passageId": "sg-p3-rice",
+      "documentId": "sg-doc-municipal-1901",
+      "confidence": 0.95,
+      "eraTag": "1901-baseline"
+    },
+    {
+      "id": "sg-f3-retracted",
+      "subject": "1899 Municipal Health Minutes",
+      "predicate": "attributes_mortality_to",
+      "object": "voluntary coolie congregation and indifference to ventilation",
+      "validFrom": "1899-01-01",
+      "validTo": "1906-05-31",
+      "recordedAt": "1899-07-01",
+      "retractedAt": "1907-06-15",
+      "retractedBy": "Prof. W. J. Simpson (1907 Sanitary Report)",
+      "retractionReason": "Refuted by structural rent & shophouse geometry survey showing back-to-back architecture and rent barriers forced crowding.",
+      "passageId": "sg-p5-retracted-1899",
+      "documentId": "sg-doc-simpson-1907",
+      "confidence": 0.2,
+      "eraTag": "1899-retracted"
+    },
+    {
+      "id": "sg-f4-simpson-bylaw",
+      "subject": "Simpson 1907 Sanitary Recommendations",
+      "predicate": "proposes_back_lane_and_cubicle_demolition",
+      "object": "mandatory rear lanes and cubicle removal across Chinatown",
+      "validFrom": "1907-06-15",
+      "validTo": "1912-12-31",
+      "recordedAt": "1907-06-15",
+      "passageId": "sg-p6-1907-clearances",
+      "documentId": "sg-doc-simpson-1907",
+      "confidence": 0.97,
+      "eraTag": "1907-reform"
+    },
+    {
+      "id": "sg-f5-radius",
+      "subject": "Day-shift rickshaw puller",
+      "predicate": "bound_to_depot_walk_radius",
+      "object": "≤12 minutes' walk for 5:30 AM shift queue",
+      "validFrom": "1900-01-01",
+      "validTo": "1905-12-31",
+      "recordedAt": "1901-09-14",
+      "passageId": "sg-p7-radius",
+      "documentId": "sg-doc-coroner-1901",
+      "confidence": 0.93,
+      "eraTag": "1901-baseline"
+    },
+    {
+      "id": "sg-f6-displacement",
+      "subject": "1901 five-foot-way clearance",
+      "predicate": "induced_rent_and_calorie_compression",
+      "object": "+35% interior berth rent and reduced midday rice rations",
+      "validFrom": "1901-01-01",
+      "validTo": "1903-12-31",
+      "recordedAt": "1901-09-14",
+      "passageId": "sg-p8-displacement",
+      "documentId": "sg-doc-coroner-1901",
+      "confidence": 0.92,
+      "eraTag": "1901-baseline"
+    }
+  ],
+  "claimPrompts": [
+    {
+      "id": "sg-c1",
+      "statement": "A Kreta Ayer puller's daily survival budget was tightly constrained before he earned a single cent of profit because fixed vehicle hire and rice floors absorbed over 60% of dry-day receipts.",
+      "targetYear": 1901,
+      "supportingPassageIds": [
+        "sg-p1-hire",
+        "sg-p3-rice"
+      ],
+      "contradictingPassageIds": [],
+      "hasTemporalViolation": false,
+      "explanation": "Both the 1901 Jinrikisha return (25¢ upfront hire) and the 1901 subsistence food floor (32–38¢/day) hold strictly during 1901 and together claim 57–63¢ before shelter or remittances."
+    },
+    {
+      "id": "sg-c2",
+      "statement": "In 1901, the Simpson 1907 back-lane demolition ordinance directly forced Kreta Ayer shophouses to remove interior wooden cubicles.",
+      "targetYear": 1901,
+      "supportingPassageIds": [],
+      "contradictingPassageIds": [
+        "sg-p6-1907-clearances",
+        "sg-p8-displacement"
+      ],
+      "hasTemporalViolation": true,
+      "temporalViolationKind": "anachronism",
+      "explanation": "Allen-interval anachronism: Simpson's report was published in June 1907 (strictly AFTER 1901). The 1901 enforcement wave targeted five-foot-way sleeping mats, not Simpson's later back-lane demolitions."
+    },
+    {
+      "id": "sg-c3",
+      "statement": "High pulmonary mortality in 1901 Chinatown occurred chiefly because pullers voluntarily preferred crowded cubicles over ventilation.",
+      "targetYear": 1901,
+      "supportingPassageIds": [],
+      "contradictingPassageIds": [
+        "sg-p5-retracted-1899",
+        "sg-p7-radius"
+      ],
+      "hasTemporalViolation": true,
+      "temporalViolationKind": "retracted-source",
+      "explanation": "Relies on the 1899 municipal assumption formally retracted in Simpson (1907) and contradicted by the 5:30 AM 12-minute depot walk-radius constraint."
+    }
+  ],
+  "hegelArc": {
+    "initialAssumption": {
+      "id": "sg-h0",
+      "title": "Pure Sanitary-Enforcement Thesis",
+      "statement": "Demolishing illegal wooden cubicles and clearing five-foot-way sleepers directly lowers disease and improves working-class welfare.",
+      "originalDomain": "All congested urban districts in colonial Singapore (1899–1907)",
+      "explainedFactIds": [
+        "sg-f1-hire",
+        "sg-f2-food"
+      ]
+    },
+    "anomalyPassageId": "sg-p8-displacement",
+    "anomalySummary": "When 1901 clearances removed cheap five-foot-way sleeping spots without cutting fixed depot hire or building near-depot housing, berth rents jumped +35% and pullers cut rice calories rather than moving to cheaper outskirts (which would lose their 5:30 AM shift queue).",
+    "sublationOptions": [
+      {
+        "id": "sg-sub-discard",
+        "label": "Discard sanitation entirely as harmful",
+        "narrowedOldDomain": "None (sanitary ventilation has zero benefit)",
+        "liftedInvariant": "All municipal regulation harms workers",
+        "newStatement": "Sanitary codes never improve urban health and should be abolished.",
+        "newlyExplainedFactIds": [
+          "sg-f6-displacement"
+        ],
+        "preservesOldDomain": false,
+        "critique": "Fails Hegel-Machine preservation: it throws away real physiological gains from light/ventilation instead of narrowing the domain where clearance works."
+      },
+      {
+        "id": "sg-sub-narrow",
+        "label": "Narrow sanitary clearance to rent-and-radius-matched supply",
+        "narrowedOldDomain": "Districts where ventilated replacement housing is supplied within the 12-min shift-handover radius at non-increasing rent",
+        "liftedInvariant": "Coupled budget + time-geography equilibrium (fixed tool hire + calorie floor + shift proximity)",
+        "newStatement": "Sanitary demolition improves welfare only when paired with replacement shelter inside the worker's time-geography radius at constant rent; otherwise it triggers rent spikes and caloric compression.",
+        "newlyExplainedFactIds": [
+          "sg-f4-simpson-bylaw",
+          "sg-f5-radius",
+          "sg-f6-displacement"
+        ],
+        "preservesOldDomain": true,
+        "critique": "Valid Hegelian sublation: preserves the physiological truth of ventilation within its narrowed domain while lifting the coupled budget-and-radius mechanism to explain the 1901 displacement anomaly."
+      },
+      {
+        "id": "sg-sub-cultural",
+        "label": "Attribute persistence to fixed cultural preferences",
+        "narrowedOldDomain": "Non-immigrant districts only",
+        "liftedInvariant": "Cultural norms override prices",
+        "newStatement": "Pullers stayed in cubicles purely out of clan habit regardless of rent or shift timing.",
+        "newlyExplainedFactIds": [],
+        "preservesOldDomain": false,
+        "critique": "Reverts to the retracted 1899 bias and fails to explain why rents jumped +35% or why 5:30 AM queue proximity mattered."
+      }
+    ],
+    "correctSublationId": "sg-sub-narrow"
+  },
+  "spatialModel": {
+    "blockTitle": "Kreta Ayer Shophouse Row & Rickshaw Depot (Sago Lane / Smith St)",
+    "mapAttribution": "Reconstructed from 1893/1903 Singapore Municipal Survey street-block footprints & Simpson (1907) shophouse cross-sections",
+    "eras": [
+      {
+        "id": "era-1901",
+        "label": "1901 Pre-Reform Baseline",
+        "year": 1901,
+        "summary": "Back-to-back brick shophouses subdivided into windowless 7×6 ft cubicles within 6 min walk of the depot."
+      },
+      {
+        "id": "era-1907",
+        "label": "1907 Clearance (No Subsidy)",
+        "year": 1907,
+        "summary": "Veranda & front-cubicle clearances reduce legal berth supply inside the depot radius, spiking remaining alley rents."
+      }
+    ],
+    "parcels": [
+      {
+        "id": "sg-lot-depot",
+        "label": "Victoria / Kreta Ayer Rickshaw Depot",
+        "kind": "depot",
+        "x": 40,
+        "y": 60,
+        "w": 230,
+        "h": 170,
+        "geometryStatus": "documented-intact",
+        "sourceCitation": "1901 Jinrikisha Dept Register & Municipal Survey",
+        "eraStates": [
+          {
+            "eraId": "era-1901",
+            "occupants": 140,
+            "metricValue": 25,
+            "metricLabel": "¢/day upfront hire",
+            "conditionTag": "baseline",
+            "summary": "5:30 AM shift handover queue; fixed 25¢ hire collected upfront."
+          },
+          {
+            "eraId": "era-1907",
+            "occupants": 155,
+            "metricValue": 28,
+            "metricLabel": "¢/day upfront hire",
+            "conditionTag": "stressed",
+            "summary": "Higher license fees pass through to shift hire while handover time stays rigid."
+          }
+        ]
+      },
+      {
+        "id": "sg-lot-shophouse-a",
+        "label": "Sago Lane Kongsi Shophouse (Cubicles)",
+        "kind": "residential",
+        "x": 310,
+        "y": 60,
+        "w": 280,
+        "h": 170,
+        "geometryStatus": "documented-intact",
+        "sourceCitation": "Simpson 1907 Plate IV; 1901 Coroner Deposition",
+        "eraStates": [
+          {
+            "eraId": "era-1901",
+            "occupants": 42,
+            "metricValue": 7,
+            "metricLabel": "¢/day berth rent",
+            "conditionTag": "stressed",
+            "summary": "14 wooden cubicles (7×6 ft); 6-min walk to depot."
+          },
+          {
+            "eraId": "era-1907",
+            "occupants": 26,
+            "metricValue": 9.5,
+            "metricLabel": "¢/day berth rent",
+            "conditionTag": "reformed",
+            "summary": "Partition removal opens airflow, but remaining berths cost +35%."
+          }
+        ]
+      },
+      {
+        "id": "sg-lot-fivefoot",
+        "label": "Smith St Five-Foot Way Corridor",
+        "kind": "street-corridor",
+        "x": 310,
+        "y": 250,
+        "w": 620,
+        "h": 70,
+        "geometryStatus": "documented-intact",
+        "sourceCitation": "Municipal Ordinance 1896 & 1888 Verandah Files",
+        "eraStates": [
+          {
+            "eraId": "era-1901",
+            "occupants": 28,
+            "metricValue": 2,
+            "metricLabel": "¢/day mat fee",
+            "conditionTag": "stressed",
+            "summary": "Overflow night sleeping mats and hawker porridge stalls."
+          },
+          {
+            "eraId": "era-1907",
+            "occupants": 4,
+            "metricValue": 0,
+            "metricLabel": "cleared (fined)",
+            "conditionTag": "acute-risk",
+            "summary": "Enforced veranda clearance removes lowest-cost buffer shelter."
+          }
+        ]
+      },
+      {
+        "id": "sg-lot-backlane",
+        "label": "Rear Back-Lane Alley (Inferred Overflow)",
+        "kind": "residential",
+        "x": 630,
+        "y": 60,
+        "w": 300,
+        "h": 170,
+        "geometryStatus": "reconstructed-inferred",
+        "sourceCitation": "Inferred interior spillover from Simpson 1907 displacement note",
+        "eraStates": [
+          {
+            "eraId": "era-1901",
+            "occupants": 30,
+            "metricValue": 6.5,
+            "metricLabel": "¢/day bunk rent",
+            "conditionTag": "stressed",
+            "summary": "Unventilated rear lean-to bunks sharing a single standpipe."
+          },
+          {
+            "eraId": "era-1907",
+            "occupants": 54,
+            "metricValue": 9,
+            "metricLabel": "¢/day bunk rent",
+            "conditionTag": "acute-risk",
+            "summary": "Displaced pullers double-shift bunks inside the 12-min walk zone."
+          }
+        ]
+      },
+      {
+        "id": "sg-lot-suburb",
+        "label": "Outlying Geylang / Serangoon Fringes",
+        "kind": "residential",
+        "x": 40,
+        "y": 360,
+        "w": 890,
+        "h": 140,
+        "geometryStatus": "reconstructed-inferred",
+        "sourceCitation": "Time-geography boundary model (>25 min walk to depot)",
+        "eraStates": [
+          {
+            "eraId": "era-1901",
+            "occupants": 8,
+            "metricValue": 4,
+            "metricLabel": "¢/day rent (28 min walk)",
+            "conditionTag": "baseline",
+            "summary": "Cheaper airy rooms, but too distant for the 5:30 AM depot queue."
+          },
+          {
+            "eraId": "era-1907",
+            "occupants": 14,
+            "metricValue": 4.5,
+            "metricLabel": "¢/day rent (28 min walk)",
+            "conditionTag": "baseline",
+            "summary": "Still inaccessible without morning tram subsidy or decentralized depots."
+          }
+        ]
+      }
+    ],
+    "changeQueries": [
+      {
+        "id": "sg-q1-spillover",
+        "query": "Where did displaced sleepers concentrate after five-foot-way and front-cubicle clearances?",
+        "targetParcelIds": [
+          "sg-lot-fivefoot",
+          "sg-lot-shophouse-a",
+          "sg-lot-backlane"
+        ],
+        "epochFrom": "era-1901",
+        "epochTo": "era-1907",
+        "explanation": "Clearing 24 sleepers from the Smith St five-foot way and 16 from Sago Lane front cubicles drove +24 overflow occupants into the adjacent Rear Back-Lane Alley (reconstructed spillover) rather than outlying fringes, because the 5:30 AM depot radius stayed binding."
+      },
+      {
+        "id": "sg-q2-rent",
+        "query": "Which parcels experienced the steepest shelter-cost shock between 1901 and 1907?",
+        "targetParcelIds": [
+          "sg-lot-shophouse-a",
+          "sg-lot-backlane"
+        ],
+        "epochFrom": "era-1901",
+        "epochTo": "era-1907",
+        "explanation": "Both Sago Lane cubicles (+35.7%, 7.0¢→9.5¢/day) and Rear Back-Lane bunks (+38.5%, 6.5¢→9.0¢/day) absorbed the scarcity premium inside the 12-minute depot radius."
+      }
+    ],
+    "defaultSeed": 19010914,
+    "horizonDays": 30,
+    "levers": [
+      {
+        "id": "hire_cents",
+        "label": "Daily Rickshaw Hire",
+        "unit": "¢/day",
+        "min": 10,
+        "max": 40,
+        "step": 5,
+        "defaultValue": 25,
+        "historicalReferenceNote": "1901 baseline: 25 Straits cents/day paid upfront to depot keeper."
+      },
+      {
+        "id": "rice_shock_pct",
+        "label": "Rice & Food Price Shock",
+        "unit": "%",
+        "min": -20,
+        "max": 50,
+        "step": 5,
+        "defaultValue": 0,
+        "historicalReferenceNote": "0% = 1901 baseline (35¢/day); +30% mirrors regional monsoon harvest spike."
+      },
+      {
+        "id": "clearance_rent_shock_pct",
+        "label": "Uncompensated Clearance Rent Shock",
+        "unit": "%",
+        "min": -30,
+        "max": 60,
+        "step": 5,
+        "defaultValue": 0,
+        "historicalReferenceNote": "+35% reproduces the 1901 five-foot-way clearance rent jump; -25% models subsidized near-depot dormitories."
+      }
+    ],
+    "agentArchetypes": [
+      {
+        "id": "sg-arch-day",
+        "name": "Day-Shift Cubicle Pullers (Sago Lane)",
+        "parcelId": "sg-lot-shophouse-a",
+        "count": 42,
+        "baseIncomePerDay": 85,
+        "baseFixedCostPerDay": 25,
+        "baseShelterCostPerDay": 7,
+        "baseSubsistenceCostPerDay": 35,
+        "baseRiskExposure": 0.012,
+        "calorieFloor": 2400,
+        "baseCaloriesPerDay": 2650,
+        "walkRadiusMinutes": 6,
+        "leverEffects": [
+          {
+            "leverId": "hire_cents",
+            "target": "fixedCost",
+            "coefficient": 1
+          },
+          {
+            "leverId": "rice_shock_pct",
+            "target": "subsistenceCost",
+            "coefficient": 0.35
+          },
+          {
+            "leverId": "clearance_rent_shock_pct",
+            "target": "shelterCost",
+            "coefficient": 0.07
+          },
+          {
+            "leverId": "clearance_rent_shock_pct",
+            "target": "riskExposure",
+            "coefficient": 0.0004
+          }
+        ]
+      },
+      {
+        "id": "sg-arch-night",
+        "name": "Night-Shift / Monsoon Marginal Pullers (Back-Lane)",
+        "parcelId": "sg-lot-backlane",
+        "count": 30,
+        "baseIncomePerDay": 68,
+        "baseFixedCostPerDay": 25,
+        "baseShelterCostPerDay": 6.5,
+        "baseSubsistenceCostPerDay": 34,
+        "baseRiskExposure": 0.022,
+        "calorieFloor": 2400,
+        "baseCaloriesPerDay": 2420,
+        "walkRadiusMinutes": 9,
+        "leverEffects": [
+          {
+            "leverId": "hire_cents",
+            "target": "fixedCost",
+            "coefficient": 1
+          },
+          {
+            "leverId": "rice_shock_pct",
+            "target": "subsistenceCost",
+            "coefficient": 0.34
+          },
+          {
+            "leverId": "clearance_rent_shock_pct",
+            "target": "shelterCost",
+            "coefficient": 0.085
+          },
+          {
+            "leverId": "clearance_rent_shock_pct",
+            "target": "riskExposure",
+            "coefficient": 0.0007
+          }
+        ]
+      }
+    ],
+    "conservationLaws": [
+      {
+        "id": "sg-law-calorie",
+        "name": "Manual-Labour Caloric Floor",
+        "formulaDescription": "Daily caloric intake after fixed hire & rent must meet ≥ 2,400 kcal/day for 12-hour hauling.",
+        "thresholdLabel": "≥ 2,400 kcal/day",
+        "criticalValue": 2400,
+        "comparator": ">=",
+        "unit": "kcal/day"
+      },
+      {
+        "id": "sg-law-walk",
+        "name": "5:30 AM Depot Time-Geography Radius",
+        "formulaDescription": "Mean walking commute from berth to depot must stay ≤ 12 min to hold shift queue priority.",
+        "thresholdLabel": "≤ 12 min",
+        "criticalValue": 12,
+        "comparator": "<=",
+        "unit": "min"
+      },
+      {
+        "id": "sg-law-deficit",
+        "name": "Household Solvency Ceiling",
+        "formulaDescription": "Fraction of household-days in budget or caloric deficit stays ≤ 25% under stable equilibrium.",
+        "thresholdLabel": "≤ 25% deficit-days",
+        "criticalValue": 25,
+        "comparator": "<=",
+        "unit": "%"
+      }
+    ]
+  },
+  "docentEntries": [
+    {
+      "id": "sg-docent-1",
+      "queryType": "define",
+      "label": "What is a five-foot way (kaki lima) and why did clearing it matter?",
+      "noviceAnswer": "A covered ground-floor arcade in front of shophouses mandated since Raffles's 1822 Town Plan. For pullers, it served as overflow sleeping space and cheap food stalls.",
+      "practitionerAnswer": "Under Singapore's shophouse ordinance, the five-foot way was legally public thoroughfare yet functionally an elastic rent buffer for informal hawkers and night sleepers; clearing it removed the cheapest substitute shelter near depots.",
+      "specialistAnswer": "Yeoh (1996) documents how municipal enforcement of veranda obstruction bylaws clashed directly with Chinatown's informal labour geography, culminating in the 1888 Verandah Riots and recurring 1901–1907 rent pass-through shocks.",
+      "citedPassageIds": [
+        "sg-p8-displacement"
+      ]
+    },
+    {
+      "id": "sg-docent-2",
+      "queryType": "bias",
+      "label": "What blind spots exist in colonial sanitary vs. municipal licensing records?",
+      "noviceAnswer": "Official registers count licensed vehicles and rooms, but miss unwritten fees, monsoon idle days, and how tired workers felt.",
+      "practitionerAnswer": "Licensing averages hide variance (monsoon drops below 60¢/day) and secret-society exactions, while sanitary reports measure air volume without accounting for fixed tool-rental extraction.",
+      "specialistAnswer": "Cross-referencing CO 275 aggregate series against Coroner's Inquests exposes survivor and institutional bias: colonial officials interpreted spatial clustering as cultural preference ('voluntary congregation') until budget-and-radius constraints were reconstructed.",
+      "citedPassageIds": [
+        "sg-p2-fares",
+        "sg-p5-retracted-1899",
+        "sg-p7-radius"
+      ]
+    },
+    {
+      "id": "sg-docent-3",
+      "queryType": "counter-evidence",
+      "label": "What archival evidence breaks the 'cultural preference for crowding' claim?",
+      "noviceAnswer": "The 1901 depositions show pullers had to live within 12 minutes' walk of the depot for the 5:30 AM queue, and when street mats were cleared, berth rents jumped 35%.",
+      "practitionerAnswer": "Three converging facts break the preference thesis: rigid 5:30 AM depot shift handovers, 25¢ fixed upfront hire compressing disposable cash, and Simpson's own 1907 admission that clearances without nearby low-rent housing displace tenants into adjacent alleys.",
+      "specialistAnswer": "Combine sg-p7-radius (binding spatial constraint), sg-p1-hire (regressive fixed cost), and sg-p6-1907-clearances (Simpson's structural rebuttal of the 1899 minutes) to establish a classic constrained-optimization equilibrium.",
+      "citedPassageIds": [
+        "sg-p1-hire",
+        "sg-p6-1907-clearances",
+        "sg-p7-radius"
+      ]
+    },
+    {
+      "id": "sg-docent-4",
+      "queryType": "challenge",
+      "label": "Challenge my hypothesis: Wouldn't cutting rickshaw hire alone fix tuberculosis?",
+      "noviceAnswer": "Lower hire improves food and cash, but windowless back-to-back shophouses still trap bad air unless housing design also improves.",
+      "practitionerAnswer": "Cutting hire relieves caloric stress and debt, yet without rear-lane ventilation (Simpson's physical finding) airborne transmission persists—hence the Hegelian synthesis requires BOTH physical ventilation AND preserved rent/radius affordability.",
+      "specialistAnswer": "Test this directly in Stage 4: lowering hire_cents to 15¢ satisfies the caloric law, whereas uncompensated clearance_rent_shock_pct = +35% breaks solvency even at lower food prices.",
+      "citedPassageIds": [
+        "sg-p4-cubicles",
+        "sg-p6-1907-clearances"
+      ]
+    }
+  ],
+  "transferProbes": [
+    {
+      "id": "sg-tr-1",
+      "skill": "sourcing",
+      "unseenExcerptTitle": "London Dock Company Superintendent's Memo (Aug 1889)",
+      "unseenExcerptSource": "Port of London Authority Archive, Dock Strike Papers (1889)",
+      "unseenExcerptDate": "1889-08-22",
+      "unseenExcerptText": "The casual labourers at the dock gates earn fivepence per hour, a generous rate; their distress is due solely to irregular attendance and refusal to reside in cheaper suburbs east of Stratford.",
+      "question": "Applying the exact sourcing & time-geography lens from Kreta Ayer, what critical omission makes this employer memo unreliable as a standalone explanation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It ignores whether daily 6:00 AM 'call-on' gate selection forced casual dockers to live within walking distance of the gates and omits how many hours per week they actually secured.",
+          "isCorrect": true,
+          "feedback": "Exact structural transfer! Like Singapore's 5:30 AM rickshaw depot queue, hourly rates hide unpaid waiting time and binding morning walk-radius constraints."
+        },
+        {
+          "id": "b",
+          "text": "It was written in London rather than Singapore, so urban labour economics cannot be compared across cities.",
+          "isCorrect": false,
+          "feedback": "Cross-regional structural comparison is valid; the flaw is the author's employer perspective omitting hours worked and call-on geography."
+        },
+        {
+          "id": "c",
+          "text": "Fivepence per hour was clearly a clerical typo for fifty pence.",
+          "isCorrect": false,
+          "feedback": "Fivepence/hour (the famous 'docker's tanner' strike demanded sixpence) was historically accurate—the distortion is framing hourly rate as steady income."
+        }
+      ]
+    },
+    {
+      "id": "sg-tr-2",
+      "skill": "anachronism",
+      "unseenExcerptTitle": "Student Essay Draft on 1903 Chinatown Housing",
+      "unseenExcerptSource": "Synthetic Draft Audit",
+      "unseenExcerptDate": "1903-04-10",
+      "unseenExcerptText": "In 1903, Kreta Ayer rickshaw pullers relocated into modern flats built by the Singapore Improvement Trust (SIT) after the 1927 Improvement Ordinance cleared Sago Lane.",
+      "question": "Which temporal-ledger rule immediately invalidates this passage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Allen-interval anachronism: the Singapore Improvement Trust was established in 1927 (valid_from 1927 > target_year 1903) and could not house 1903 pullers.",
+          "isCorrect": true,
+          "feedback": "Correct! Bi-temporal interval checking catches post-dated institutions immediately."
+        },
+        {
+          "id": "b",
+          "text": "Sago Lane did not exist in 1903.",
+          "isCorrect": false,
+          "feedback": "Sago Lane was already a dense Kreta Ayer street in 1903; the error is back-projecting the 1927 SIT."
+        },
+        {
+          "id": "c",
+          "text": "No rickshaw pullers lived in Chinatown.",
+          "isCorrect": false,
+          "feedback": "Kreta Ayer was one of the primary concentrations of rickshaw coolies in Singapore."
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "id": "sg-bib-1",
+      "citation": "Simpson, W. J. (1907). Report on the Sanitary Condition of Singapore. London: Waterlow & Sons.",
+      "archiveOrPublisher": "Colonial Office / NUS Libraries",
+      "year": 1907,
+      "url": "https://libportal.nus.edu.sg/",
+      "provenanceNote": "Primary colonial sanitary engineering survey documenting Kreta Ayer cubicle geometry and mortality."
+    },
+    {
+      "id": "sg-bib-2",
+      "citation": "Warren, J. F. (1986; repr. 2003). Rickshaw Coolie: A People's History of Singapore, 1880–1940. Singapore: NUS Press.",
+      "archiveOrPublisher": "Oxford University Press / NUS Press",
+      "year": 1986,
+      "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=27d04e05-03f3-4d28-8087-c73e29199c62",
+      "provenanceNote": "Ground-breaking reconstruction from Singapore Coroner's Inquests and Jinrikisha Department records."
+    },
+    {
+      "id": "sg-bib-3",
+      "citation": "Yeoh, B. S. A. (1996). Contesting Space in Colonial Singapore: Power Relations and the Urban Built Environment. Kuala Lumpur: Oxford University Press.",
+      "archiveOrPublisher": "Oxford University Press / NUS Press",
+      "year": 1996,
+      "url": "https://nuspress.nus.edu.sg/",
+      "provenanceNote": "Primary analysis of municipal veranda bylaws, 1888 Verandah Riots, and back-lane reforms."
+    }
+  ]
+}
